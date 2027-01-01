@@ -1,0 +1,98 @@
+
+
+Symbols from C:\Users\User\AppData\Local\Temp\claude\s\599813237740\scratchpad\b20/wo_zou_hou.ino.elf:
+
+Name                  Value   Class        Type         Size     Line  Section
+
+__heap_end          |00000000|   W  |            NOTYPE|        |     |*ABS*
+__TEXT_REGION_ORIGIN__|00000000|   W  |            NOTYPE|        |     |*ABS*
+__tmp_reg__         |00000000|   a  |            NOTYPE|        |     |*ABS*
+__vector_default    |00000000|   W  |            NOTYPE|        |     |.text	../../../../../crt1/gcrt1.S:63
+__vectors           |00000000|   T  |            NOTYPE|        |     |.text	../../../../../crt1/gcrt1.S:63
+__zero_reg__        |00000001|   a  |            NOTYPE|        |     |*ABS*
+__FUSE_REGION_LENGTH__|0000000a|   A  |            NOTYPE|        |     |*ABS*
+__CCP__             |00000034|   a  |            NOTYPE|        |     |*ABS*
+__trampolines_end   |00000034|   T  |            NOTYPE|        |     |.text
+__trampolines_start |00000034|   T  |            NOTYPE|        |     |.text
+track2              |00000034|   t  |            OBJECT|000002bc|     |.text
+__SP_L__            |0000003d|   a  |            NOTYPE|        |     |*ABS*
+__SP_H__            |0000003e|   a  |            NOTYPE|        |     |*ABS*
+__SREG__            |0000003f|   a  |            NOTYPE|        |     |*ABS*
+__EEPROM_REGION_LENGTH__|00000080|   A  |            NOTYPE|        |     |*ABS*
+__DATA_REGION_LENGTH__|00000100|   A  |            NOTYPE|        |     |*ABS*
+track1              |000002f0|   t  |            OBJECT|000002bd|     |.text
+__LOCK_REGION_LENGTH__|00000400|   A  |            NOTYPE|        |     |*ABS*
+__SIGNATURE_REGION_LENGTH__|00000400|   A  |            NOTYPE|        |     |*ABS*
+__USER_SIGNATURE_REGION_LENGTH__|00000400|   A  |            NOTYPE|        |     |*ABS*
+octaveInc           |000005ad|   t  |            OBJECT|00000030|     |.text
+timings             |000005dd|   t  |            OBJECT|0000005a|     |.text
+tempos              |00000637|   t  |            OBJECT|00000020|     |.text
+__ctors_end         |00000658|   T  |            NOTYPE|        |     |.text	../../../../../crt1/gcrt1.S:230
+__ctors_start       |00000658|   T  |            NOTYPE|        |     |.text	../../../../../crt1/gcrt1.S:230
+__dtors_end         |00000658|   T  |            NOTYPE|        |     |.text	../../../../../crt1/gcrt1.S:230
+__dtors_start       |00000658|   T  |            NOTYPE|        |     |.text	../../../../../crt1/gcrt1.S:230
+__init              |00000658|   W  |            NOTYPE|        |     |.text	../../../../../crt1/gcrt1.S:230
+_initThreeStuff()   |00000664|   T  |              FUNC|00000018|     |.text	C:\Users\User\AppData\Local\Arduino15\packages\megaTinyCore\hardware\megaavr\2.6.11\cores\megatinycore/main.cpp:149
+__do_copy_data      |0000067c|   T  |            NOTYPE|00000016|     |.text	/home/admin/Arduino/toolchain-avr-special-master/gcc-build/avr/avrxmega3/short-calls/libgcc/../../../../../gcc/libgcc/config/avr/lib1funcs.S:2409
+__do_clear_bss      |00000692|   T  |            NOTYPE|00000010|     |.text	/home/admin/Arduino/toolchain-avr-special-master/gcc-build/avr/avrxmega3/short-calls/libgcc/../../../../../gcc/libgcc/config/avr/lib1funcs.S:2441
+.do_clear_bss_loop  |0000069a|   t  |            NOTYPE|        |     |.text	/home/admin/Arduino/toolchain-avr-special-master/gcc-build/avr/avrxmega3/short-calls/libgcc/../../../../../gcc/libgcc/config/avr/lib1funcs.S:2446
+.do_clear_bss_start |0000069c|   t  |            NOTYPE|        |     |.text	/home/admin/Arduino/toolchain-avr-special-master/gcc-build/avr/avrxmega3/short-calls/libgcc/../../../../../gcc/libgcc/config/avr/lib1funcs.S:2448
+__bad_interrupt     |000006a6|   T  |            NOTYPE|        |     |.text	../../../../../crt1/gcrt1.S:209
+__vector_1          |000006a6|   W  |            NOTYPE|        |     |.text	../../../../../crt1/gcrt1.S:209
+__vector_10         |000006a6|   W  |            NOTYPE|        |     |.text	../../../../../crt1/gcrt1.S:209
+__vector_11         |000006a6|   W  |            NOTYPE|        |     |.text	../../../../../crt1/gcrt1.S:209
+__vector_12         |000006a6|   W  |            NOTYPE|        |     |.text	../../../../../crt1/gcrt1.S:209
+__vector_15         |000006a6|   W  |            NOTYPE|        |     |.text	../../../../../crt1/gcrt1.S:209
+__vector_16         |000006a6|   W  |            NOTYPE|        |     |.text	../../../../../crt1/gcrt1.S:209
+__vector_17         |000006a6|   W  |            NOTYPE|        |     |.text	../../../../../crt1/gcrt1.S:209
+__vector_18         |000006a6|   W  |            NOTYPE|        |     |.text	../../../../../crt1/gcrt1.S:209
+__vector_19         |000006a6|   W  |            NOTYPE|        |     |.text	../../../../../crt1/gcrt1.S:209
+__vector_2          |000006a6|   W  |            NOTYPE|        |     |.text	../../../../../crt1/gcrt1.S:209
+__vector_20         |000006a6|   W  |            NOTYPE|        |     |.text	../../../../../crt1/gcrt1.S:209
+__vector_21         |000006a6|   W  |            NOTYPE|        |     |.text	../../../../../crt1/gcrt1.S:209
+__vector_22         |000006a6|   W  |            NOTYPE|        |     |.text	../../../../../crt1/gcrt1.S:209
+__vector_23         |000006a6|   W  |            NOTYPE|        |     |.text	../../../../../crt1/gcrt1.S:209
+__vector_24         |000006a6|   W  |            NOTYPE|        |     |.text	../../../../../crt1/gcrt1.S:209
+__vector_25         |000006a6|   W  |            NOTYPE|        |     |.text	../../../../../crt1/gcrt1.S:209
+__vector_3          |000006a6|   W  |            NOTYPE|        |     |.text	../../../../../crt1/gcrt1.S:209
+__vector_4          |000006a6|   W  |            NOTYPE|        |     |.text	../../../../../crt1/gcrt1.S:209
+__vector_5          |000006a6|   W  |            NOTYPE|        |     |.text	../../../../../crt1/gcrt1.S:209
+__vector_6          |000006a6|   W  |            NOTYPE|        |     |.text	../../../../../crt1/gcrt1.S:209
+__vector_7          |000006a6|   W  |            NOTYPE|        |     |.text	../../../../../crt1/gcrt1.S:209
+__vector_8          |000006a6|   W  |            NOTYPE|        |     |.text	../../../../../crt1/gcrt1.S:209
+__vector_9          |000006a6|   W  |            NOTYPE|        |     |.text	../../../../../crt1/gcrt1.S:209
+nextUnit()          |000006a8|   t  |              FUNC|0000007e|     |.text	C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:260
+__vector_14         |00000726|   T  |              FUNC|0000005e|     |.text	C:\Users\User\AppData\Local\Arduino15\packages\megaTinyCore\hardware\megaavr\2.6.11\cores\megatinycore/wiring_micros_ISR.h:835
+ovf_end             |00000742|   t  |            NOTYPE|        |     |.text	C:\Users\User\AppData\Local\Arduino15\packages\megaTinyCore\hardware\megaavr\2.6.11\cores\megatinycore/wiring_micros_ISR.h:950
+sub4                |0000075c|   t  |            NOTYPE|        |     |.text	C:\Users\User\AppData\Local\Arduino15\packages\megaTinyCore\hardware\megaavr\2.6.11\cores\megatinycore/wiring_micros_ISR.h:950
+sub_end             |00000776|   t  |            NOTYPE|        |     |.text	C:\Users\User\AppData\Local\Arduino15\packages\megaTinyCore\hardware\megaavr\2.6.11\cores\megatinycore/wiring_micros_ISR.h:950
+__vector_13         |00000784|   T  |              FUNC|000000a8|     |.text	C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:193
+main                |0000082c|   T  |              FUNC|000002fc|     |.text	C:\Users\User\AppData\Local\Arduino15\packages\megaTinyCore\hardware\megaavr\2.6.11\cores\megatinycore/main.cpp:49
+__udivmodqi4        |00000b28|   T  |            NOTYPE|00000018|     |.text	/home/admin/Arduino/toolchain-avr-special-master/gcc-build/avr/avrxmega3/short-calls/libgcc/../../../../../gcc/libgcc/config/avr/lib1funcs.S:1346
+__udivmodqi4_loop   |00000b2e|   t  |            NOTYPE|        |     |.text	/home/admin/Arduino/toolchain-avr-special-master/gcc-build/avr/avrxmega3/short-calls/libgcc/../../../../../gcc/libgcc/config/avr/lib1funcs.S:1350
+__udivmodqi4_ep     |00000b36|   t  |            NOTYPE|        |     |.text	/home/admin/Arduino/toolchain-avr-special-master/gcc-build/avr/avrxmega3/short-calls/libgcc/../../../../../gcc/libgcc/config/avr/lib1funcs.S:1355
+_exit               |00000b40|   T  |            NOTYPE|        |     |.text	/home/admin/Arduino/toolchain-avr-special-master/gcc-build/avr/avrxmega3/short-calls/libgcc/../../../../../gcc/libgcc/config/avr/lib1funcs.S:2278
+exit                |00000b40|   W  |            NOTYPE|        |     |.text	/home/admin/Arduino/toolchain-avr-special-master/gcc-build/avr/avrxmega3/short-calls/libgcc/../../../../../gcc/libgcc/config/avr/lib1funcs.S:2278
+__stop_program      |00000b42|   t  |            NOTYPE|        |     |.text	/home/admin/Arduino/toolchain-avr-special-master/gcc-build/avr/avrxmega3/short-calls/libgcc/../../../../../gcc/libgcc/config/avr/lib1funcs.S:2280
+_etext              |00000b44|   T  |            NOTYPE|        |     |.text
+__data_load_start   |00000b48|   A  |            NOTYPE|        |     |*ABS*
+__data_load_end     |00000b4c|   A  |            NOTYPE|        |     |*ABS*
+__TEXT_REGION_LENGTH__|00001000|   A  |            NOTYPE|        |     |*ABS*
+__stack             |00003fff|   W  |            NOTYPE|        |     |*ABS*
+__RODATA_PM_OFFSET__|00008000|   A  |            NOTYPE|        |     |*ABS*
+__DATA_REGION_ORIGIN__|00803f00|   A  |            NOTYPE|        |     |*ABS*
+__data_start        |00803f00|   D  |            NOTYPE|        |     |.data
+__PeripheralControl |00803f00|   d  |            OBJECT|00000001|     |.data	C:\Users\User\AppData\Local\Arduino15\packages\megaTinyCore\hardware\megaavr\2.6.11\cores\megatinycore/wiring.c:48
+unitSamples         |00803f01|   d  |            OBJECT|00000002|     |.data	C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:189
+__bss_start         |00803f04|   B  |            NOTYPE|        |     |.bss
+__data_end          |00803f04|   D  |            NOTYPE|        |     |.data
+_edata              |00803f04|   D  |            NOTYPE|        |     |.data
+__vector_13::sampleCount|00803f04|   b  |            OBJECT|00000002|     |.bss
+unitsPending        |00803f06|   b  |            OBJECT|00000001|     |.bss	C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:188
+voice               |00803f07|   b  |            OBJECT|0000002a|     |.bss	C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:187
+envelope            |00803f31|   b  |            OBJECT|0000000c|     |.bss	C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:190
+unitsLeft           |00803f3d|   b  |            OBJECT|00000006|     |.bss	C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:191
+timingStruct        |00803f43|   b  |            OBJECT|0000000a|     |.bss	C:\Users\User\AppData\Local\Arduino15\packages\megaTinyCore\hardware\megaavr\2.6.11\cores\megatinycore/wiring.c:67
+__bss_end           |00803f4d|   B  |            NOTYPE|        |     |.bss
+_end                |00803f4d|   N  |            NOTYPE|        |     |.comment
+__eeprom_end        |00810000|   N  |            NOTYPE|        |     |.comment

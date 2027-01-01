@@ -1,0 +1,1691 @@
+
+C:\Users\User\AppData\Local\Temp\claude\s\599813237740\scratchpad\b20/wo_zou_hou.ino.elf:     file format elf32-avr
+
+
+Disassembly of section .text:
+
+00000000 <__vectors>:
+__vectors():
+../../../../../crt1/gcrt1.S:63
+   0:	2b c3       	rjmp	.+1622   	; 0x658 <__ctors_end>
+../../../../../crt1/gcrt1.S:67
+   2:	51 c3       	rjmp	.+1698   	; 0x6a6 <__bad_interrupt>
+../../../../../crt1/gcrt1.S:68
+   4:	50 c3       	rjmp	.+1696   	; 0x6a6 <__bad_interrupt>
+../../../../../crt1/gcrt1.S:69
+   6:	4f c3       	rjmp	.+1694   	; 0x6a6 <__bad_interrupt>
+../../../../../crt1/gcrt1.S:70
+   8:	4e c3       	rjmp	.+1692   	; 0x6a6 <__bad_interrupt>
+../../../../../crt1/gcrt1.S:71
+   a:	4d c3       	rjmp	.+1690   	; 0x6a6 <__bad_interrupt>
+../../../../../crt1/gcrt1.S:72
+   c:	4c c3       	rjmp	.+1688   	; 0x6a6 <__bad_interrupt>
+../../../../../crt1/gcrt1.S:73
+   e:	4b c3       	rjmp	.+1686   	; 0x6a6 <__bad_interrupt>
+../../../../../crt1/gcrt1.S:74
+  10:	4a c3       	rjmp	.+1684   	; 0x6a6 <__bad_interrupt>
+../../../../../crt1/gcrt1.S:75
+  12:	49 c3       	rjmp	.+1682   	; 0x6a6 <__bad_interrupt>
+../../../../../crt1/gcrt1.S:76
+  14:	48 c3       	rjmp	.+1680   	; 0x6a6 <__bad_interrupt>
+../../../../../crt1/gcrt1.S:77
+  16:	47 c3       	rjmp	.+1678   	; 0x6a6 <__bad_interrupt>
+../../../../../crt1/gcrt1.S:78
+  18:	46 c3       	rjmp	.+1676   	; 0x6a6 <__bad_interrupt>
+../../../../../crt1/gcrt1.S:79
+  1a:	b4 c3       	rjmp	.+1896   	; 0x784 <__vector_13>
+../../../../../crt1/gcrt1.S:80
+  1c:	84 c3       	rjmp	.+1800   	; 0x726 <__vector_14>
+../../../../../crt1/gcrt1.S:81
+  1e:	43 c3       	rjmp	.+1670   	; 0x6a6 <__bad_interrupt>
+../../../../../crt1/gcrt1.S:82
+  20:	42 c3       	rjmp	.+1668   	; 0x6a6 <__bad_interrupt>
+../../../../../crt1/gcrt1.S:83
+  22:	41 c3       	rjmp	.+1666   	; 0x6a6 <__bad_interrupt>
+../../../../../crt1/gcrt1.S:84
+  24:	40 c3       	rjmp	.+1664   	; 0x6a6 <__bad_interrupt>
+../../../../../crt1/gcrt1.S:85
+  26:	3f c3       	rjmp	.+1662   	; 0x6a6 <__bad_interrupt>
+../../../../../crt1/gcrt1.S:86
+  28:	3e c3       	rjmp	.+1660   	; 0x6a6 <__bad_interrupt>
+../../../../../crt1/gcrt1.S:87
+  2a:	3d c3       	rjmp	.+1658   	; 0x6a6 <__bad_interrupt>
+../../../../../crt1/gcrt1.S:88
+  2c:	3c c3       	rjmp	.+1656   	; 0x6a6 <__bad_interrupt>
+../../../../../crt1/gcrt1.S:89
+  2e:	3b c3       	rjmp	.+1654   	; 0x6a6 <__bad_interrupt>
+../../../../../crt1/gcrt1.S:90
+  30:	3a c3       	rjmp	.+1652   	; 0x6a6 <__bad_interrupt>
+../../../../../crt1/gcrt1.S:91
+  32:	39 c3       	rjmp	.+1650   	; 0x6a6 <__bad_interrupt>
+
+00000034 <__trampolines_end>:
+__trampolines_start():
+  34:	d3 0e       	add	r13, r19
+  36:	58 1c       	adc	r5, r8
+  38:	53 58       	subi	r21, 0x83	; 131
+  3a:	1c 53       	subi	r17, 0x3C	; 60
+  3c:	58 1c       	adc	r5, r8
+  3e:	53 58       	subi	r21, 0x83	; 131
+  40:	1c 53       	subi	r17, 0x3C	; 60
+  42:	57 1c       	adc	r5, r7
+  44:	53 57       	subi	r21, 0x73	; 115
+  46:	1c 53       	subi	r17, 0x3C	; 60
+  48:	57 1c       	adc	r5, r7
+  4a:	53 57       	subi	r21, 0x73	; 115
+  4c:	1c 55       	subi	r17, 0x5C	; 92
+  4e:	58 1c       	adc	r5, r8
+  50:	55 58       	subi	r21, 0x85	; 133
+  52:	1c 55       	subi	r17, 0x5C	; 92
+  54:	58 1c       	adc	r5, r8
+  56:	55 58       	subi	r21, 0x85	; 133
+  58:	1c 53       	subi	r17, 0x3C	; 60
+  5a:	57 1c       	adc	r5, r7
+  5c:	53 57       	subi	r21, 0x73	; 115
+  5e:	1c 53       	subi	r17, 0x3C	; 60
+  60:	57 1c       	adc	r5, r7
+  62:	53 57       	subi	r21, 0x73	; 115
+  64:	1c 51       	subi	r17, 0x1C	; 28
+  66:	55 18       	sub	r5, r5
+  68:	51 55       	subi	r21, 0x51	; 81
+  6a:	18 51       	subi	r17, 0x18	; 24
+  6c:	55 18       	sub	r5, r5
+  6e:	51 55       	subi	r21, 0x51	; 81
+  70:	18 53       	subi	r17, 0x38	; 56
+  72:	57 1c       	adc	r5, r7
+  74:	53 57       	subi	r21, 0x73	; 115
+  76:	1c 53       	subi	r17, 0x3C	; 60
+  78:	57 1c       	adc	r5, r7
+  7a:	53 57       	subi	r21, 0x73	; 115
+  7c:	1c 51       	subi	r17, 0x1C	; 28
+  7e:	55 1a       	sub	r5, r21
+  80:	51 55       	subi	r21, 0x51	; 81
+  82:	1a 51       	subi	r17, 0x1A	; 26
+  84:	55 1a       	sub	r5, r21
+  86:	51 55       	subi	r21, 0x51	; 81
+  88:	1a 87       	std	Y+10, r17	; 0x0a
+  8a:	24 8e       	std	Z+28, r2	; 0x1c
+  8c:	20 93 1d 8c 	sts	0x8C1D, r18	; 0x808c1d <__bss_end+0x4cd0>
+  90:	05 13       	cpse	r16, r21
+  92:	18 13       	cpse	r17, r24
+  94:	1a 13       	cpse	r17, r26
+  96:	1c 13       	cpse	r17, r28
+  98:	10 17       	cp	r17, r16
+  9a:	1c 17       	cp	r17, r28
+  9c:	1f 17       	cp	r17, r31
+  9e:	1c 17       	cp	r17, r28
+  a0:	09 10       	cpse	r0, r9
+  a2:	15 10       	cpse	r1, r5
+  a4:	17 10       	cpse	r1, r7
+  a6:	18 15       	cp	r17, r8
+  a8:	10 17       	cp	r17, r16
+  aa:	1c 17       	cp	r17, r28
+  ac:	1c 17       	cp	r17, r28
+  ae:	1f 13       	cpse	r17, r31
+  b0:	11 18       	sub	r1, r1
+  b2:	1d 18       	sub	r1, r13
+  b4:	1f 18       	sub	r1, r15
+  b6:	21 18       	sub	r2, r1
+  b8:	10 18       	sub	r1, r0
+  ba:	1c 18       	sub	r1, r12
+  bc:	1f 18       	sub	r1, r15
+  be:	1c 18       	sub	r1, r12
+  c0:	0e 15       	cp	r16, r14
+  c2:	1a 15       	cp	r17, r10
+  c4:	1d 15       	cp	r17, r13
+  c6:	1a 15       	cp	r17, r10
+  c8:	07 0e       	add	r0, r23
+  ca:	13 15       	cp	r17, r3
+  cc:	97 1c       	adc	r9, r7
+  ce:	85 01       	movw	r16, r10
+  d0:	0c 11       	cpse	r16, r12
+  d2:	15 18       	sub	r1, r5
+  d4:	1d 18       	sub	r1, r13
+  d6:	15 07       	cpc	r17, r21
+  d8:	0e 13       	cpse	r16, r30
+  da:	17 9a       	sbi	0x02, 7	; 2
+  dc:	05 17       	cp	r16, r21
+  de:	84 01       	movw	r16, r8
+  e0:	0b 10       	cpse	r0, r11
+  e2:	13 97       	sbiw	r26, 0x03	; 3
+  e4:	05 13       	cpse	r16, r21
+  e6:	89 01       	movw	r16, r18
+  e8:	10 15       	cp	r17, r0
+  ea:	18 9c       	mul	r1, r8
+  ec:	05 18       	sub	r0, r5
+  ee:	8e 01       	movw	r16, r28
+  f0:	15 1a       	sub	r1, r21
+  f2:	1d 21       	and	r17, r13
+  f4:	26 21       	and	r18, r6
+  f6:	1d 07       	cpc	r17, r29
+  f8:	0e 13       	cpse	r16, r30
+  fa:	17 1a       	sub	r1, r23
+  fc:	1f 1a       	sub	r1, r31
+  fe:	17 0c       	add	r1, r7
+ 100:	13 18       	sub	r1, r3
+ 102:	1a 1c       	adc	r1, r10
+ 104:	9f 23       	and	r25, r31
+ 106:	85 01       	movw	r16, r10
+ 108:	0c 11       	cpse	r16, r12
+ 10a:	15 18       	sub	r1, r5
+ 10c:	1d 18       	sub	r1, r13
+ 10e:	15 07       	cpc	r17, r21
+ 110:	0e 13       	cpse	r16, r30
+ 112:	17 9a       	sbi	0x02, 7	; 2
+ 114:	05 17       	cp	r16, r21
+ 116:	84 01       	movw	r16, r8
+ 118:	0b 10       	cpse	r0, r11
+ 11a:	13 97       	sbiw	r26, 0x03	; 3
+ 11c:	05 13       	cpse	r16, r21
+ 11e:	89 01       	movw	r16, r18
+ 120:	10 15       	cp	r17, r0
+ 122:	18 9c       	mul	r1, r8
+ 124:	05 18       	sub	r0, r5
+ 126:	8e 01       	movw	r16, r28
+ 128:	15 1a       	sub	r1, r21
+ 12a:	1d 21       	and	r17, r13
+ 12c:	24 21       	and	r18, r4
+ 12e:	1d 07       	cpc	r17, r29
+ 130:	0e 13       	cpse	r16, r30
+ 132:	17 1a       	sub	r1, r23
+ 134:	1f 1a       	sub	r1, r31
+ 136:	17 d3       	rcall	.+1582   	; 0x766 <sub4+0xa>
+ 138:	05 58       	subi	r16, 0x85	; 133
+ 13a:	1a 53       	subi	r17, 0x3A	; 58
+ 13c:	58 1a       	sub	r5, r24
+ 13e:	53 58       	subi	r21, 0x83	; 131
+ 140:	1a 53       	subi	r17, 0x3A	; 58
+ 142:	58 1a       	sub	r5, r24
+ 144:	d3 1e       	adc	r13, r19
+ 146:	57 1a       	sub	r5, r23
+ 148:	91 01       	movw	r18, r2
+ 14a:	18 1f       	adc	r17, r24
+ 14c:	a1 13       	cpse	r26, r17
+ 14e:	93 01       	movw	r18, r6
+ 150:	1a 21       	and	r17, r10
+ 152:	a3 13       	cpse	r26, r19
+ 154:	90 01       	movw	r18, r0
+ 156:	17 1c       	adc	r1, r7
+ 158:	1f a3       	std	Y+39, r17	; 0x27
+ 15a:	05 1f       	adc	r16, r21
+ 15c:	89 01       	movw	r16, r18
+ 15e:	10 15       	cp	r17, r0
+ 160:	18 1c       	adc	r1, r8
+ 162:	18 15       	cp	r17, r8
+ 164:	10 05       	cpc	r17, r0
+ 166:	0c 11       	cpse	r16, r12
+ 168:	15 18       	sub	r1, r5
+ 16a:	15 11       	cpse	r17, r5
+ 16c:	0c 07       	cpc	r16, r28
+ 16e:	0e 13       	cpse	r16, r30
+ 170:	17 9a       	sbi	0x02, 7	; 2
+ 172:	05 17       	cp	r16, r21
+ 174:	8c 01       	movw	r16, r24
+ 176:	13 1c       	adc	r1, r3
+ 178:	18 13       	cpse	r17, r24
+ 17a:	1a 22       	and	r1, r26
+ 17c:	9f 12       	cpse	r9, r31
+ 17e:	98 0f       	add	r25, r24
+ 180:	c0 05       	cpc	r28, r0
+ 182:	0c c5       	rjmp	.+2584   	; 0xb9c <__data_load_end+0x50>
+ 184:	08 11       	cpse	r16, r8
+ 186:	91 01       	movw	r18, r2
+ 188:	18 1d       	adc	r17, r8
+ 18a:	1f 21       	and	r17, r15
+ 18c:	c7 08       	sbc	r12, r7
+ 18e:	13 93       	.word	0x9313	; ????
+ 190:	01 1a       	sub	r0, r17
+ 192:	17 15       	cp	r17, r7
+ 194:	13 c4       	rjmp	.+2086   	; 0x9bc <main+0x190>
+ 196:	08 10       	cpse	r0, r8
+ 198:	90 01       	movw	r18, r0
+ 19a:	17 1c       	adc	r1, r7
+ 19c:	1f 23       	and	r17, r31
+ 19e:	15 1c       	adc	r1, r5
+ 1a0:	21 23       	and	r18, r17
+ 1a2:	a4 05       	cpc	r26, r4
+ 1a4:	10 8e       	std	Z+24, r1	; 0x18
+ 1a6:	01 15       	cp	r16, r1
+ 1a8:	1a 1c       	adc	r1, r10
+ 1aa:	9d 0e       	add	r9, r29
+ 1ac:	87 01       	movw	r16, r14
+ 1ae:	0e 13       	cpse	r16, r30
+ 1b0:	15 97       	sbiw	r26, 0x05	; 5
+ 1b2:	0e 8c       	ldd	r0, Y+30	; 0x1e
+ 1b4:	01 13       	cpse	r16, r17
+ 1b6:	18 1a       	sub	r1, r24
+ 1b8:	1c 9f       	mul	r17, r28
+ 1ba:	03 85       	ldd	r16, Z+11	; 0x0b
+ 1bc:	05 0c       	add	r0, r5
+ 1be:	95 0e       	add	r9, r21
+ 1c0:	87 05       	cpc	r24, r7
+ 1c2:	0e 97       	sbiw	r24, 0x0e	; 14
+ 1c4:	0e 84       	ldd	r0, Y+14	; 0x0e
+ 1c6:	05 0b       	sbc	r16, r21
+ 1c8:	93 0e       	add	r9, r19
+ 1ca:	89 05       	cpc	r24, r9
+ 1cc:	10 98       	cbi	0x02, 0	; 2
+ 1ce:	0e 85       	ldd	r16, Y+14	; 0x0e
+ 1d0:	05 0c       	add	r0, r5
+ 1d2:	95 0e       	add	r9, r21
+ 1d4:	87 05       	cpc	r24, r7
+ 1d6:	0e 97       	sbiw	r24, 0x0e	; 14
+ 1d8:	0e 8c       	ldd	r0, Y+30	; 0x1e
+ 1da:	05 13       	cpse	r16, r21
+ 1dc:	9c 0e       	add	r9, r28
+ 1de:	8c 05       	cpc	r24, r12
+ 1e0:	16 9c       	mul	r1, r6
+ 1e2:	0e 85       	ldd	r16, Y+14	; 0x0e
+ 1e4:	05 0c       	add	r0, r5
+ 1e6:	95 0e       	add	r9, r21
+ 1e8:	87 05       	cpc	r24, r7
+ 1ea:	0e 97       	sbiw	r24, 0x0e	; 14
+ 1ec:	0e 84       	ldd	r0, Y+14	; 0x0e
+ 1ee:	05 0b       	sbc	r16, r21
+ 1f0:	93 0e       	add	r9, r19
+ 1f2:	89 05       	cpc	r24, r9
+ 1f4:	10 98       	cbi	0x02, 0	; 2
+ 1f6:	0e 85       	ldd	r16, Y+14	; 0x0e
+ 1f8:	05 0c       	add	r0, r5
+ 1fa:	95 0e       	add	r9, r21
+ 1fc:	87 05       	cpc	r24, r7
+ 1fe:	0e 97       	sbiw	r24, 0x0e	; 14
+ 200:	0e 8c       	ldd	r0, Y+30	; 0x1e
+ 202:	05 13       	cpse	r16, r21
+ 204:	9c 0e       	add	r9, r28
+ 206:	8c 05       	cpc	r24, r12
+ 208:	16 9c       	mul	r1, r6
+ 20a:	11 91       	ld	r17, Z+
+ 20c:	01 18       	sub	r0, r1
+ 20e:	1f a1       	ldd	r17, Y+39	; 0x27
+ 210:	13 93       	.word	0x9313	; ????
+ 212:	01 1a       	sub	r0, r17
+ 214:	21 a3       	std	Z+33, r18	; 0x21
+ 216:	13 90       	.word	0x9013	; ????
+ 218:	01 17       	cp	r16, r17
+ 21a:	1c 1f       	adc	r17, r28
+ 21c:	a3 05       	cpc	r26, r3
+ 21e:	1f 89       	ldd	r17, Y+23	; 0x17
+ 220:	01 10       	cpse	r0, r1
+ 222:	15 18       	sub	r1, r5
+ 224:	1c 18       	sub	r1, r12
+ 226:	15 10       	cpse	r1, r5
+ 228:	05 0c       	add	r0, r5
+ 22a:	11 15       	cp	r17, r1
+ 22c:	18 15       	cp	r17, r8
+ 22e:	11 0c       	add	r1, r1
+ 230:	07 0e       	add	r0, r23
+ 232:	13 17       	cp	r17, r19
+ 234:	9a 05       	cpc	r25, r10
+ 236:	17 8c       	ldd	r1, Z+31	; 0x1f
+ 238:	01 13       	cpse	r16, r17
+ 23a:	1c 18       	sub	r1, r12
+ 23c:	13 1a       	sub	r1, r19
+ 23e:	22 9f       	mul	r18, r18
+ 240:	12 98       	cbi	0x02, 2	; 2
+ 242:	0f c0       	rjmp	.+30     	; 0x262 <__DATA_REGION_LENGTH__+0x162>
+ 244:	05 0c       	add	r0, r5
+ 246:	c5 08       	sbc	r12, r5
+ 248:	11 91       	ld	r17, Z+
+ 24a:	01 18       	sub	r0, r1
+ 24c:	1d 1f       	adc	r17, r29
+ 24e:	21 c7       	rjmp	.+3650   	; 0x1092 <__TEXT_REGION_LENGTH__+0x92>
+ 250:	08 13       	cpse	r16, r24
+ 252:	93 01       	movw	r18, r6
+ 254:	1a 17       	cp	r17, r26
+ 256:	15 13       	cpse	r17, r21
+ 258:	c4 08       	sbc	r12, r4
+ 25a:	10 90 01 17 	lds	r1, 0x1701	; 0x801701 <__RODATA_PM_OFFSET__+0x7f9701>
+ 25e:	1c 1f       	adc	r17, r28
+ 260:	23 15       	cp	r18, r3
+ 262:	1c 21       	and	r17, r12
+ 264:	23 a4       	ldd	r2, Z+43	; 0x2b
+ 266:	05 10       	cpse	r0, r5
+ 268:	8e 01       	movw	r16, r28
+ 26a:	15 1a       	sub	r1, r21
+ 26c:	1c 9d       	mul	r17, r12
+ 26e:	0e 87       	std	Y+14, r16	; 0x0e
+ 270:	01 0e       	add	r0, r17
+ 272:	13 15       	cp	r17, r3
+ 274:	97 0e       	add	r9, r23
+ 276:	8c 01       	movw	r16, r24
+ 278:	13 18       	sub	r1, r3
+ 27a:	1a 1c       	adc	r1, r10
+ 27c:	9f 03       	fmulsu	r17, r23
+ 27e:	85 05       	cpc	r24, r5
+ 280:	0c 91       	ld	r16, X
+ 282:	0e 87       	std	Y+14, r16	; 0x0e
+ 284:	05 0e       	add	r0, r21
+ 286:	93 0e       	add	r9, r19
+ 288:	84 05       	cpc	r24, r4
+ 28a:	0b 90       	.word	0x900b	; ????
+ 28c:	0e 89       	ldd	r16, Y+22	; 0x16
+ 28e:	05 10       	cpse	r0, r5
+ 290:	95 0e       	add	r9, r21
+ 292:	82 01       	movw	r16, r4
+ 294:	09 0e       	add	r0, r25
+ 296:	11 95       	neg	r17
+ 298:	0e 87       	std	Y+14, r16	; 0x0e
+ 29a:	01 0e       	add	r0, r17
+ 29c:	13 17       	cp	r17, r19
+ 29e:	9a 05       	cpc	r25, r10
+ 2a0:	13 8c       	ldd	r1, Z+27	; 0x1b
+ 2a2:	01 13       	cpse	r16, r17
+ 2a4:	18 1c       	adc	r1, r8
+ 2a6:	9f 05       	cpc	r25, r15
+ 2a8:	18 cc       	rjmp	.-2000   	; 0xfffffada <__eeprom_end+0xff7efada>
+ 2aa:	1b 80       	ldd	r1, Y+3	; 0x03
+ 2ac:	1c c5       	rjmp	.+2616   	; 0xce6 <__data_load_end+0x19a>
+ 2ae:	0e 11       	cpse	r16, r14
+ 2b0:	55 58       	subi	r21, 0x85	; 133
+ 2b2:	1c 47       	sbci	r17, 0x7C	; 124
+ 2b4:	13 53       	subi	r17, 0x33	; 51
+ 2b6:	57 1a       	sub	r5, r23
+ 2b8:	44 10       	cpse	r4, r4
+ 2ba:	53 57       	subi	r21, 0x73	; 115
+ 2bc:	1a 89       	ldd	r17, Y+18	; 0x12
+ 2be:	05 10       	cpse	r0, r5
+ 2c0:	95 0e       	add	r9, r21
+ 2c2:	8e 05       	cpc	r24, r14
+ 2c4:	15 98       	cbi	0x02, 5	; 2
+ 2c6:	0e 93       	st	-X, r16
+ 2c8:	05 1a       	sub	r0, r21
+ 2ca:	9d 0e       	add	r9, r29
+ 2cc:	8c 05       	cpc	r24, r12
+ 2ce:	13 1a       	sub	r1, r19
+ 2d0:	9d 01       	movw	r18, r26
+ 2d2:	1a 9c       	mul	r1, r10
+ 2d4:	1c 8e       	std	Y+28, r1	; 0x1c
+ 2d6:	05 14       	cp	r0, r5
+ 2d8:	9d 0e       	add	r9, r29
+ 2da:	91 05       	cpc	r25, r1
+ 2dc:	18 a0       	ldd	r1, Y+32	; 0x20
+ 2de:	0e 94 2b 97 	call	0x12e56	; 0x12e56 <__RODATA_PM_OFFSET__+0xae56>
+ 2e2:	2a 9a       	sbi	0x05, 2	; 5
+ 2e4:	29 9f       	mul	r18, r25
+ 2e6:	28 8c       	ldd	r2, Y+24	; 0x18
+ 2e8:	2c 93       	st	X, r18
+ 2ea:	27 9a       	sbi	0x04, 7	; 4
+ 2ec:	07 98       	cbi	0x00, 7	; 0
+ 2ee:	1c ff       	.word	0xff1c	; ????
+
+000002f0 <track1>:
+ 2f0:	a8 05 28 a8 0e b0 05 2f ab 16 ad 05 26 a4 01 a6     ..(..../....&...
+ 300:	05 a8 1a a9 05 a8 21 a8 05 29 a4 16 ab 05 ab 01     ......!..)......
+ 310:	28 ab 22 a8 01 29 ab 0e a9 05 a8 14 a9 05 a6 15     (."..)..........
+ 320:	98 01 15 97 0e ab 0d b0 0c b2 0a b7 09 a8 05 28     ...............(
+ 330:	a8 0e b0 05 2f ab 16 ad 05 26 a4 01 a6 05 a8 19     ..../....&......
+ 340:	a8 05 29 a8 01 a4 05 a8 19 a8 05 29 a9 0e a4 15     ..)........)....
+ 350:	ab 05 2b 2b 2b a4 16 ab 01 28 ab 0e a8 05 a9 0e     ..+++....(......
+ 360:	a9 05 29 a8 0e a6 05 a6 10 b0 01 2f ad 05 a9 01     ..)......../....
+ 370:	a9 05 b0 08 af 05 ad 01 ad 05 a8 01 2b 28 ab 05     ............+(..
+ 380:	a8 01 ab 05 28 a8 01 a9 05 ab 01 a9 05 28 a9 01     ....(........(..
+ 390:	a9 05 b0 13 b0 01 b0 05 2f ad 01 af 05 ab 1f a4     ......../.......
+ 3a0:	01 26 ab 0f a9 01 28 a9 05 a9 01 a9 05 29 a9 01     .&....(......)..
+ 3b0:	b4 05 b5 01 af 05 af 01 2f 2f af 05 af 01 af 05     ........//......
+ 3c0:	ab 01 2b 2b b4 05 b5 01 af 02 b0 05 ab 01 a9 05     ..++............
+ 3d0:	a8 01 a9 05 b0 18 b4 01 34 34 b4 14 b2 01 b2 13     ........44......
+ 3e0:	ab 0d b0 0c b2 0b b4 02 ad 01 b4 05 b5 08 b4 01     ................
+ 3f0:	32 30 b2 08 b0 05 b2 02 af 01 af 05 b2 02 b4 01     20..............
+ 400:	32 30 2f b0 08 b2 05 34 ad 01 ad 05 b7 08 b7 01     20/....4........
+ 410:	32 32 b2 05 b0 01 32 30 b2 05 b0 01 b2 05 b0 01     22....20........
+ 420:	b7 00 32 b4 08 ba 00 37 34 30 2e 2b 28 24 22 1f     ..2....740.+($".
+ 430:	1c 18 b4 05 ad 01 b7 0e b9 01 34 35 34 b2 13 b2     ..........454...
+ 440:	05 af 01 2f af 05 32 34 b2 01 b0 06 a9 01 28 a9     .../..24......(.
+ 450:	05 a9 01 b0 05 34 b2 0e b0 01 b2 04 30 2f b0 14     .....4......0/..
+ 460:	a4 01 28 b0 1c a8 05 30 2f 2b a8 17 a6 01 a8 14     ..(....0/+......
+ 470:	a3 05 a4 1c a8 05 30 2f 2b a8 17 a6 01 a8 14 ab     ......0/+.......
+ 480:	05 a8 1c a8 05 30 2f 2b a8 17 a6 01 a8 14 a3 05     .....0/+........
+ 490:	a4 1c a8 05 30 2f 2b a8 17 a6 01 a8 14 ab 05 a8     ....0/+.........
+ 4a0:	1e b4 02 ad 01 b4 05 b5 08 b4 01 32 30 b2 08 b0     ...........20...
+ 4b0:	05 b2 02 af 01 af 05 b2 02 b4 01 32 30 2f b0 08     ...........20/..
+ 4c0:	b2 05 34 ad 01 ad 05 b7 08 b7 01 32 32 b2 05 b0     ..4........22...
+ 4d0:	01 32 30 b2 05 b0 01 b2 05 b0 01 b7 00 32 b4 08     .20..........2..
+ 4e0:	ba 00 37 34 30 2e 2b 28 24 22 1f 1c 18 b4 05 ad     ..740.+($"......
+ 4f0:	01 b7 0e b9 01 34 35 34 b2 13 b2 05 af 01 2f af     .....454....../.
+ 500:	05 32 34 b2 01 b0 06 a9 01 28 a9 05 a9 01 b0 05     .24......(......
+ 510:	34 b2 0e b0 01 b2 04 30 2f b0 14 a4 01 28 b0 1c     4......0/....(..
+ 520:	a8 05 a1 01 a1 05 28 a9 01 28 26 24 a6 08 a3 01     ......(..(&$....
+ 530:	24 a6 05 a6 01 a6 0e a4 01 23 24 23 a4 13 9d 05     $........#$#....
+ 540:	9c 01 9d 05 a4 08 a4 01 a3 05 1f 2b ab 01 ab 04     ...........+....
+ 550:	28 2b a8 0e ba 00 37 34 30 2e 2b 28 24 22 1f 1c     (+....740.+($"..
+ 560:	18 16 13 10 0c a8 05 a8 01 28 28 b0 08 af 05 ab     .........((.....
+ 570:	0e a3 01 24 a6 05 a6 01 a6 05 a9 08 23 24 9d 01     ...$........#$..
+ 580:	1c 9d 05 a4 01 a4 05 a6 08 a8 05 a9 01 a4 08 a3     ................
+ 590:	05 a4 1e a8 04 29 28 a4 05 1f a4 14 a3 05 a8 25     .....)(........%
+ 5a0:	a3 0e a4 01 26 a4 26 9d 01 1a 9c 1c ff              ....&.&......
+
+000005ad <octaveInc>:
+ 5ad:	59 25 11 00 5a 2a 12 00 e1 3e 13 00 d8 63 14 00     Y%..Z*...>...c..
+ 5bd:	3c 9a 15 00 14 e3 16 00 7a 3f 18 00 98 b0 19 00     <.......z?......
+ 5cd:	a8 37 1b 00 fa d5 1c 00 ee 8c 1e 00 fd 5d 20 00     .7...........] .
+
+000005dd <timings>:
+ 5dd:	05 06 0b 0c 0b 18 0b 84 0f 10 17 18 17 24 17 30     .............$.0
+ 5ed:	23 24 25 3e 28 03 28 89 2c 04 2f 03 2f 30 2f 48     #$%>(.(.,././0/H
+ 5fd:	2f 78 2f 90 3b 0c 3b 3c 47 48 47 60 47 90 53 54     /x/.;.;<GHG`G.ST
+ 60d:	53 60 53 6c 53 84 59 01 5f 60 5f 90 5f c0 6b 54     S`SlS.Y._`_._.kT
+ 61d:	77 18 77 90 77 c0 83 84 8f 18 8f 90 9b 30 a7 18     w.w.w........0..
+ 62d:	b7 b8 ba 03 bd 03 bf 02 bf 18                       ..........
+
+00000637 <tempos>:
+ 637:	00 00 59 02 c0 2a 59 02 c6 2a 81 02 cc 2a af 02     ..Y..*Y..*...*..
+ 647:	d2 2a e4 02 d8 2a 21 03 a0 2c b2 04 d0 2c 59 02     .*...*!..,...,Y.
+	...
+
+00000658 <__ctors_end>:
+__dtors_end():
+../../../../../crt1/gcrt1.S:230
+ 658:	11 24       	eor	r1, r1
+../../../../../crt1/gcrt1.S:231
+ 65a:	1f be       	out	0x3f, r1	; 63
+../../../../../crt1/gcrt1.S:232
+ 65c:	cf ef       	ldi	r28, 0xFF	; 255
+../../../../../crt1/gcrt1.S:234
+ 65e:	cd bf       	out	0x3d, r28	; 61
+../../../../../crt1/gcrt1.S:236
+ 660:	df e3       	ldi	r29, 0x3F	; 63
+../../../../../crt1/gcrt1.S:237
+ 662:	de bf       	out	0x3e, r29	; 62
+
+00000664 <_initThreeStuff()>:
+init_reset_flags():
+C:\Users\User\AppData\Local\Arduino15\packages\megaTinyCore\hardware\megaavr\2.6.11\cores\megatinycore/main.cpp:104
+
+  /* Minimum: Reset if we wound up here through malfunction - this relies on user clearing the  *
+   * register on startup, which is rarely done in Arduino land.                                 */
+  void __attribute__((weak)) init_reset_flags() ;
+  void __attribute__((weak)) init_reset_flags() {
+    uint8_t flags = RSTCTRL.RSTFR;
+ 664:	80 91 40 00 	lds	r24, 0x0040	; 0x800040 <__RODATA_PM_OFFSET__+0x7f8040>
+C:\Users\User\AppData\Local\Arduino15\packages\megaTinyCore\hardware\megaavr\2.6.11\cores\megatinycore/main.cpp:105
+    RSTCTRL.RSTFR = flags;
+ 668:	80 93 40 00 	sts	0x0040, r24	; 0x800040 <__RODATA_PM_OFFSET__+0x7f8040>
+C:\Users\User\AppData\Local\Arduino15\packages\megaTinyCore\hardware\megaavr\2.6.11\cores\megatinycore/main.cpp:106
+    if (flags == 0) {
+ 66c:	81 11       	cpse	r24, r1
+ 66e:	05 c0       	rjmp	.+10     	; 0x67a <_initThreeStuff()+0x16>
+C:\Users\User\AppData\Local\Arduino15\packages\megaTinyCore\hardware\megaavr\2.6.11\cores\megatinycore/main.cpp:107
+      _PROTECTED_WRITE(RSTCTRL.SWRR, 1);
+ 670:	98 ed       	ldi	r25, 0xD8	; 216
+ 672:	21 e0       	ldi	r18, 0x01	; 1
+ 674:	94 bf       	out	0x34, r25	; 52
+ 676:	20 93 41 00 	sts	0x0041, r18	; 0x800041 <__RODATA_PM_OFFSET__+0x7f8041>
+C:\Users\User\AppData\Local\Arduino15\packages\megaTinyCore\hardware\megaavr\2.6.11\cores\megatinycore/main.cpp:109
+    }
+    GPIOR0 = flags;
+ 67a:	8c bb       	out	0x1c, r24	; 28
+
+0000067c <__do_copy_data>:
+__do_copy_data():
+/home/admin/Arduino/toolchain-avr-special-master/gcc-build/avr/avrxmega3/short-calls/libgcc/../../../../../gcc/libgcc/config/avr/lib1funcs.S:2409
+ 67c:	1f e3       	ldi	r17, 0x3F	; 63
+/home/admin/Arduino/toolchain-avr-special-master/gcc-build/avr/avrxmega3/short-calls/libgcc/../../../../../gcc/libgcc/config/avr/lib1funcs.S:2410
+ 67e:	a0 e0       	ldi	r26, 0x00	; 0
+/home/admin/Arduino/toolchain-avr-special-master/gcc-build/avr/avrxmega3/short-calls/libgcc/../../../../../gcc/libgcc/config/avr/lib1funcs.S:2411
+ 680:	bf e3       	ldi	r27, 0x3F	; 63
+/home/admin/Arduino/toolchain-avr-special-master/gcc-build/avr/avrxmega3/short-calls/libgcc/../../../../../gcc/libgcc/config/avr/lib1funcs.S:2412
+ 682:	e8 e4       	ldi	r30, 0x48	; 72
+/home/admin/Arduino/toolchain-avr-special-master/gcc-build/avr/avrxmega3/short-calls/libgcc/../../../../../gcc/libgcc/config/avr/lib1funcs.S:2413
+ 684:	fb e0       	ldi	r31, 0x0B	; 11
+/home/admin/Arduino/toolchain-avr-special-master/gcc-build/avr/avrxmega3/short-calls/libgcc/../../../../../gcc/libgcc/config/avr/lib1funcs.S:2414
+ 686:	02 c0       	rjmp	.+4      	; 0x68c <__do_copy_data+0x10>
+/home/admin/Arduino/toolchain-avr-special-master/gcc-build/avr/avrxmega3/short-calls/libgcc/../../../../../gcc/libgcc/config/avr/lib1funcs.S:2417
+ 688:	05 90       	lpm	r0, Z+
+/home/admin/Arduino/toolchain-avr-special-master/gcc-build/avr/avrxmega3/short-calls/libgcc/../../../../../gcc/libgcc/config/avr/lib1funcs.S:2422
+ 68a:	0d 92       	st	X+, r0
+/home/admin/Arduino/toolchain-avr-special-master/gcc-build/avr/avrxmega3/short-calls/libgcc/../../../../../gcc/libgcc/config/avr/lib1funcs.S:2424
+ 68c:	a4 30       	cpi	r26, 0x04	; 4
+/home/admin/Arduino/toolchain-avr-special-master/gcc-build/avr/avrxmega3/short-calls/libgcc/../../../../../gcc/libgcc/config/avr/lib1funcs.S:2425
+ 68e:	b1 07       	cpc	r27, r17
+/home/admin/Arduino/toolchain-avr-special-master/gcc-build/avr/avrxmega3/short-calls/libgcc/../../../../../gcc/libgcc/config/avr/lib1funcs.S:2426
+ 690:	d9 f7       	brne	.-10     	; 0x688 <__do_copy_data+0xc>
+
+00000692 <__do_clear_bss>:
+__do_clear_bss():
+/home/admin/Arduino/toolchain-avr-special-master/gcc-build/avr/avrxmega3/short-calls/libgcc/../../../../../gcc/libgcc/config/avr/lib1funcs.S:2441
+ 692:	2f e3       	ldi	r18, 0x3F	; 63
+/home/admin/Arduino/toolchain-avr-special-master/gcc-build/avr/avrxmega3/short-calls/libgcc/../../../../../gcc/libgcc/config/avr/lib1funcs.S:2442
+ 694:	a4 e0       	ldi	r26, 0x04	; 4
+/home/admin/Arduino/toolchain-avr-special-master/gcc-build/avr/avrxmega3/short-calls/libgcc/../../../../../gcc/libgcc/config/avr/lib1funcs.S:2443
+ 696:	bf e3       	ldi	r27, 0x3F	; 63
+/home/admin/Arduino/toolchain-avr-special-master/gcc-build/avr/avrxmega3/short-calls/libgcc/../../../../../gcc/libgcc/config/avr/lib1funcs.S:2444
+ 698:	01 c0       	rjmp	.+2      	; 0x69c <.do_clear_bss_start>
+
+0000069a <.do_clear_bss_loop>:
+/home/admin/Arduino/toolchain-avr-special-master/gcc-build/avr/avrxmega3/short-calls/libgcc/../../../../../gcc/libgcc/config/avr/lib1funcs.S:2446
+ 69a:	1d 92       	st	X+, r1
+
+0000069c <.do_clear_bss_start>:
+/home/admin/Arduino/toolchain-avr-special-master/gcc-build/avr/avrxmega3/short-calls/libgcc/../../../../../gcc/libgcc/config/avr/lib1funcs.S:2448
+ 69c:	ad 34       	cpi	r26, 0x4D	; 77
+/home/admin/Arduino/toolchain-avr-special-master/gcc-build/avr/avrxmega3/short-calls/libgcc/../../../../../gcc/libgcc/config/avr/lib1funcs.S:2449
+ 69e:	b2 07       	cpc	r27, r18
+/home/admin/Arduino/toolchain-avr-special-master/gcc-build/avr/avrxmega3/short-calls/libgcc/../../../../../gcc/libgcc/config/avr/lib1funcs.S:2450
+ 6a0:	e1 f7       	brne	.-8      	; 0x69a <.do_clear_bss_loop>
+.do_clear_bss_start():
+../../../../../crt1/gcrt1.S:314
+ 6a2:	c4 d0       	rcall	.+392    	; 0x82c <main>
+../../../../../crt1/gcrt1.S:315
+ 6a4:	4d c2       	rjmp	.+1178   	; 0xb40 <_exit>
+
+000006a6 <__bad_interrupt>:
+__vector_22():
+../../../../../crt1/gcrt1.S:209
+ 6a6:	ac cc       	rjmp	.-1704   	; 0x0 <__vectors>
+
+000006a8 <nextUnit()>:
+nextUnit():
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:260
+    return;
+  }
+}
+
+// Wait one time unit, then fade and end notes
+void nextUnit() {
+ 6a8:	cf 93       	push	r28
+ 6aa:	df 93       	push	r29
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:261
+  while (unitsPending == 0) {}
+ 6ac:	80 91 06 3f 	lds	r24, 0x3F06	; 0x803f06 <unitsPending>
+ 6b0:	88 23       	and	r24, r24
+ 6b2:	e1 f3       	breq	.-8      	; 0x6ac <nextUnit()+0x4>
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:262
+  ATOMIC_BLOCK(ATOMIC_RESTORESTATE) { unitsPending--; }
+ 6b4:	9f b7       	in	r25, 0x3f	; 63
+__iCliRetVal():
+c:\users\user\appdata\local\arduino15\packages\dxcore\tools\avr-gcc\7.3.0-atmel3.6.1-azduino7b1\avr\include\util/atomic.h:50
+    return 1;
+}
+
+static __inline__ uint8_t __iCliRetVal(void)
+{
+    cli();
+ 6b6:	f8 94       	cli
+nextUnit():
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:262
+ 6b8:	80 91 06 3f 	lds	r24, 0x3F06	; 0x803f06 <unitsPending>
+ 6bc:	81 50       	subi	r24, 0x01	; 1
+ 6be:	80 93 06 3f 	sts	0x3F06, r24	; 0x803f06 <unitsPending>
+__iRestore():
+c:\users\user\appdata\local\arduino15\packages\dxcore\tools\avr-gcc\7.3.0-atmel3.6.1-azduino7b1\avr\include\util/atomic.h:70
+    (void)__s;
+}
+
+static __inline__ void __iRestore(const  uint8_t *__s)
+{
+    SREG = *__s;
+ 6c2:	9f bf       	out	0x3f, r25	; 63
+c:\users\user\appdata\local\arduino15\packages\dxcore\tools\avr-gcc\7.3.0-atmel3.6.1-azduino7b1\avr\include\util/atomic.h:71
+    __asm__ volatile ("" ::: "memory");
+ 6c4:	ad e3       	ldi	r26, 0x3D	; 61
+ 6c6:	bf e3       	ldi	r27, 0x3F	; 63
+ 6c8:	e1 e3       	ldi	r30, 0x31	; 49
+ 6ca:	ff e3       	ldi	r31, 0x3F	; 63
+ 6cc:	30 e0       	ldi	r19, 0x00	; 0
+ 6ce:	20 e0       	ldi	r18, 0x00	; 0
+nextUnit():
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:268
+
+  for (uint8_t i = 0; i < VOICES; i++) {
+    if (unitsLeft[i] == 0) continue;
+    if (--unitsLeft[i] == 0) envelope[i] = 0;
+    else envelope[i] -= envelope[i] >> 6;          // about 1.2 s decay
+    voice[i].level = envelope[i] >> 8;
+ 6d0:	47 e0       	ldi	r20, 0x07	; 7
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:265
+void nextUnit() {
+  while (unitsPending == 0) {}
+  ATOMIC_BLOCK(ATOMIC_RESTORESTATE) { unitsPending--; }
+
+  for (uint8_t i = 0; i < VOICES; i++) {
+    if (unitsLeft[i] == 0) continue;
+ 6d2:	8d 91       	ld	r24, X+
+ 6d4:	88 23       	and	r24, r24
+ 6d6:	89 f0       	breq	.+34     	; 0x6fa <nextUnit()+0x52>
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:266
+    if (--unitsLeft[i] == 0) envelope[i] = 0;
+ 6d8:	81 50       	subi	r24, 0x01	; 1
+ 6da:	ed 01       	movw	r28, r26
+ 6dc:	21 97       	sbiw	r28, 0x01	; 1
+ 6de:	88 83       	st	Y, r24
+ 6e0:	81 11       	cpse	r24, r1
+ 6e2:	14 c0       	rjmp	.+40     	; 0x70c <nextUnit()+0x64>
+ 6e4:	10 82       	st	Z, r1
+ 6e6:	11 82       	std	Z+1, r1	; 0x01
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:268
+    else envelope[i] -= envelope[i] >> 6;          // about 1.2 s decay
+    voice[i].level = envelope[i] >> 8;
+ 6e8:	81 81       	ldd	r24, Z+1	; 0x01
+ 6ea:	42 9f       	mul	r20, r18
+ 6ec:	e0 01       	movw	r28, r0
+ 6ee:	43 9f       	mul	r20, r19
+ 6f0:	d0 0d       	add	r29, r0
+ 6f2:	11 24       	eor	r1, r1
+ 6f4:	c9 5f       	subi	r28, 0xF9	; 249
+ 6f6:	d0 4c       	sbci	r29, 0xC0	; 192
+ 6f8:	8e 83       	std	Y+6, r24	; 0x06
+ 6fa:	2f 5f       	subi	r18, 0xFF	; 255
+ 6fc:	3f 4f       	sbci	r19, 0xFF	; 255
+ 6fe:	32 96       	adiw	r30, 0x02	; 2
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:264
+// Wait one time unit, then fade and end notes
+void nextUnit() {
+  while (unitsPending == 0) {}
+  ATOMIC_BLOCK(ATOMIC_RESTORESTATE) { unitsPending--; }
+
+  for (uint8_t i = 0; i < VOICES; i++) {
+ 700:	26 30       	cpi	r18, 0x06	; 6
+ 702:	31 05       	cpc	r19, r1
+ 704:	31 f7       	brne	.-52     	; 0x6d2 <nextUnit()+0x2a>
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:270
+    if (unitsLeft[i] == 0) continue;
+    if (--unitsLeft[i] == 0) envelope[i] = 0;
+    else envelope[i] -= envelope[i] >> 6;          // about 1.2 s decay
+    voice[i].level = envelope[i] >> 8;
+  }
+}
+ 706:	df 91       	pop	r29
+ 708:	cf 91       	pop	r28
+ 70a:	08 95       	ret
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:267
+  ATOMIC_BLOCK(ATOMIC_RESTORESTATE) { unitsPending--; }
+
+  for (uint8_t i = 0; i < VOICES; i++) {
+    if (unitsLeft[i] == 0) continue;
+    if (--unitsLeft[i] == 0) envelope[i] = 0;
+    else envelope[i] -= envelope[i] >> 6;          // about 1.2 s decay
+ 70c:	80 81       	ld	r24, Z
+ 70e:	91 81       	ldd	r25, Z+1	; 0x01
+ 710:	bc 01       	movw	r22, r24
+ 712:	56 e0       	ldi	r21, 0x06	; 6
+ 714:	76 95       	lsr	r23
+ 716:	67 95       	ror	r22
+ 718:	5a 95       	dec	r21
+ 71a:	e1 f7       	brne	.-8      	; 0x714 <nextUnit()+0x6c>
+ 71c:	86 1b       	sub	r24, r22
+ 71e:	97 0b       	sbc	r25, r23
+ 720:	80 83       	st	Z, r24
+ 722:	91 83       	std	Z+1, r25	; 0x01
+ 724:	e1 cf       	rjmp	.-62     	; 0x6e8 <nextUnit()+0x40>
+
+00000726 <__vector_14>:
+__vector_14():
+C:\Users\User\AppData\Local\Arduino15\packages\megaTinyCore\hardware\megaavr\2.6.11\cores\megatinycore/wiring_micros_ISR.h:839
+  #else
+    ISR(MILLIS_TIMER_VECTOR, ISR_NAKED) {
+      // Common Interrupt header for TCB, TCA and TCD;
+      // Clears the Timer Interrupt flag and pushes the CPU Registers
+      // 7 words / 7 clocks
+      __asm__ __volatile__(
+ 726:	8f 93       	push	r24
+ 728:	81 e0       	ldi	r24, 0x01	; 1
+ 72a:	80 93 8d 0a 	sts	0x0A8D, r24	; 0x800a8d <__RODATA_PM_OFFSET__+0x7f8a8d>
+ 72e:	8f b7       	in	r24, 0x3f	; 63
+ 730:	8f 93       	push	r24
+ 732:	ef 93       	push	r30
+ 734:	ff 93       	push	r31
+C:\Users\User\AppData\Local\Arduino15\packages\megaTinyCore\hardware\megaavr\2.6.11\cores\megatinycore/wiring_micros_ISR.h:950
+        [MIINC]  "M" ((0x0000 - MILLIS_INC) & 0xFF),
+        [MINCD]  "M" ((0xFFFF - MILLIS_INC) & 0xFF)
+      );
+  */
+
+      __asm__ __volatile__(
+ 736:	e3 e4       	ldi	r30, 0x43	; 67
+ 738:	ff e3       	ldi	r31, 0x3F	; 63
+ 73a:	9f 93       	push	r25
+ 73c:	68 94       	set
+ 73e:	8f ef       	ldi	r24, 0xFF	; 255
+ 740:	0d c0       	rjmp	.+26     	; 0x75c <sub4>
+
+00000742 <ovf_end>:
+ 742:	e8 94       	clt
+ 744:	84 81       	ldd	r24, Z+4	; 0x04
+ 746:	95 81       	ldd	r25, Z+5	; 0x05
+ 748:	80 5d       	subi	r24, 0xD0	; 208
+ 74a:	9c 4f       	sbci	r25, 0xFC	; 252
+ 74c:	84 83       	std	Z+4, r24	; 0x04
+ 74e:	95 83       	std	Z+5, r25	; 0x05
+ 750:	88 5e       	subi	r24, 0xE8	; 232
+ 752:	93 40       	sbci	r25, 0x03	; 3
+ 754:	80 f0       	brcs	.+32     	; 0x776 <sub_end>
+ 756:	84 83       	std	Z+4, r24	; 0x04
+ 758:	95 83       	std	Z+5, r25	; 0x05
+ 75a:	8f ef       	ldi	r24, 0xFF	; 255
+
+0000075c <sub4>:
+ 75c:	90 81       	ld	r25, Z
+ 75e:	98 1b       	sub	r25, r24
+ 760:	91 93       	st	Z+, r25
+ 762:	90 81       	ld	r25, Z
+ 764:	9f 4f       	sbci	r25, 0xFF	; 255
+ 766:	91 93       	st	Z+, r25
+ 768:	90 81       	ld	r25, Z
+ 76a:	9f 4f       	sbci	r25, 0xFF	; 255
+ 76c:	91 93       	st	Z+, r25
+ 76e:	90 81       	ld	r25, Z
+ 770:	9f 4f       	sbci	r25, 0xFF	; 255
+ 772:	91 93       	st	Z+, r25
+ 774:	36 f3       	brts	.-52     	; 0x742 <ovf_end>
+
+00000776 <sub_end>:
+ 776:	9f 91       	pop	r25
+C:\Users\User\AppData\Local\Arduino15\packages\megaTinyCore\hardware\megaavr\2.6.11\cores\megatinycore/wiring_micros_ISR.h:1012
+        [MINCD]  "M" ((0xFFFF - MILLIS_INC) & 0xFF)
+      );
+    #endif /* (defined(MILLIS_USE_TIMERB0) || defined(MILLIS_USE_TIMERB1) || defined(MILLIS_USE_TIMERB2) || defined(MILLIS_USE_TIMERB3) || defined(MILLIS_USE_TIMERB4)) */
+    // Common ISR Epilogue for TCA, TCB and TCD, popping register in reverse Order
+    // 6 words, 14 clocks
+    __asm__ __volatile__(
+ 778:	ff 91       	pop	r31
+ 77a:	ef 91       	pop	r30
+ 77c:	8f 91       	pop	r24
+ 77e:	8f bf       	out	0x3f, r24	; 63
+ 780:	8f 91       	pop	r24
+ 782:	18 95       	reti
+
+00000784 <__vector_13>:
+__vector_13():
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:193
+volatile uint8_t unitsPending;     // time units waiting to be handled
+volatile uint16_t unitSamples = 601; // length of a time unit, in samples
+uint16_t envelope[VOICES];         // amplitude in 8.8 fixed point
+uint8_t  unitsLeft[VOICES];        // 0 = voice is free
+
+ISR(TCB0_INT_vect) {
+ 784:	1f 92       	push	r1
+ 786:	0f 92       	push	r0
+ 788:	0f b6       	in	r0, 0x3f	; 63
+ 78a:	0f 92       	push	r0
+ 78c:	11 24       	eor	r1, r1
+ 78e:	cf 92       	push	r12
+ 790:	df 92       	push	r13
+ 792:	ef 92       	push	r14
+ 794:	2f 93       	push	r18
+ 796:	3f 93       	push	r19
+ 798:	8f 93       	push	r24
+ 79a:	9f 93       	push	r25
+ 79c:	af 93       	push	r26
+ 79e:	ef 93       	push	r30
+ 7a0:	ff 93       	push	r31
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:195
+  static uint16_t sampleCount;
+  TCB0.INTFLAGS = TCB_CAPT_bm;
+ 7a2:	81 e0       	ldi	r24, 0x01	; 1
+ 7a4:	80 93 46 0a 	sts	0x0A46, r24	; 0x800a46 <__RODATA_PM_OFFSET__+0x7f8a46>
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:198
+
+  uint8_t mix = 0;
+  volatile Voice *v = voice;
+ 7a8:	e7 e0       	ldi	r30, 0x07	; 7
+ 7aa:	ff e3       	ldi	r31, 0x3F	; 63
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:197
+
+ISR(TCB0_INT_vect) {
+  static uint16_t sampleCount;
+  TCB0.INTFLAGS = TCB_CAPT_bm;
+
+  uint8_t mix = 0;
+ 7ac:	20 e0       	ldi	r18, 0x00	; 0
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:201
+  volatile Voice *v = voice;
+  uint8_t n = VOICES;
+  do {
+    __uint24 p = v->phase + v->inc;
+ 7ae:	80 81       	ld	r24, Z
+ 7b0:	91 81       	ldd	r25, Z+1	; 0x01
+ 7b2:	a2 81       	ldd	r26, Z+2	; 0x02
+ 7b4:	c3 80       	ldd	r12, Z+3	; 0x03
+ 7b6:	d4 80       	ldd	r13, Z+4	; 0x04
+ 7b8:	e5 80       	ldd	r14, Z+5	; 0x05
+ 7ba:	8c 0d       	add	r24, r12
+ 7bc:	9d 1d       	adc	r25, r13
+ 7be:	ae 1d       	adc	r26, r14
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:202
+    v->phase = p;
+ 7c0:	80 83       	st	Z, r24
+ 7c2:	91 83       	std	Z+1, r25	; 0x01
+ 7c4:	a2 83       	std	Z+2, r26	; 0x02
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:203
+    if ((uint8_t)(p >> 16) & 0x80) mix += v->level;
+ 7c6:	a7 ff       	sbrs	r26, 7
+ 7c8:	02 c0       	rjmp	.+4      	; 0x7ce <__vector_13+0x4a>
+ 7ca:	86 81       	ldd	r24, Z+6	; 0x06
+ 7cc:	28 0f       	add	r18, r24
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:204
+    v++;
+ 7ce:	37 96       	adiw	r30, 0x07	; 7
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:205
+  } while (--n);
+ 7d0:	8f e3       	ldi	r24, 0x3F	; 63
+ 7d2:	e1 33       	cpi	r30, 0x31	; 49
+ 7d4:	f8 07       	cpc	r31, r24
+ 7d6:	59 f7       	brne	.-42     	; 0x7ae <__vector_13+0x2a>
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:206
+  TCA0.SPLIT.HCMP0 = mix;
+ 7d8:	20 93 29 0a 	sts	0x0A29, r18	; 0x800a29 <__RODATA_PM_OFFSET__+0x7f8a29>
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:208
+
+  if (++sampleCount >= unitSamples) {
+ 7dc:	80 91 04 3f 	lds	r24, 0x3F04	; 0x803f04 <__data_end>
+ 7e0:	90 91 05 3f 	lds	r25, 0x3F05	; 0x803f05 <__data_end+0x1>
+ 7e4:	01 96       	adiw	r24, 0x01	; 1
+ 7e6:	80 93 04 3f 	sts	0x3F04, r24	; 0x803f04 <__data_end>
+ 7ea:	90 93 05 3f 	sts	0x3F05, r25	; 0x803f05 <__data_end+0x1>
+ 7ee:	20 91 01 3f 	lds	r18, 0x3F01	; 0x803f01 <unitSamples>
+ 7f2:	30 91 02 3f 	lds	r19, 0x3F02	; 0x803f02 <unitSamples+0x1>
+ 7f6:	82 17       	cp	r24, r18
+ 7f8:	93 07       	cpc	r25, r19
+ 7fa:	48 f0       	brcs	.+18     	; 0x80e <__vector_13+0x8a>
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:209
+    sampleCount = 0;
+ 7fc:	10 92 04 3f 	sts	0x3F04, r1	; 0x803f04 <__data_end>
+ 800:	10 92 05 3f 	sts	0x3F05, r1	; 0x803f05 <__data_end+0x1>
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:210
+    unitsPending++;
+ 804:	80 91 06 3f 	lds	r24, 0x3F06	; 0x803f06 <unitsPending>
+ 808:	8f 5f       	subi	r24, 0xFF	; 255
+ 80a:	80 93 06 3f 	sts	0x3F06, r24	; 0x803f06 <unitsPending>
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:212
+  }
+}
+ 80e:	ff 91       	pop	r31
+ 810:	ef 91       	pop	r30
+ 812:	af 91       	pop	r26
+ 814:	9f 91       	pop	r25
+ 816:	8f 91       	pop	r24
+ 818:	3f 91       	pop	r19
+ 81a:	2f 91       	pop	r18
+ 81c:	ef 90       	pop	r14
+ 81e:	df 90       	pop	r13
+ 820:	cf 90       	pop	r12
+ 822:	0f 90       	pop	r0
+ 824:	0f be       	out	0x3f, r0	; 63
+ 826:	0f 90       	pop	r0
+ 828:	1f 90       	pop	r1
+ 82a:	18 95       	reti
+
+0000082c <main>:
+main():
+C:\Users\User\AppData\Local\Arduino15\packages\megaTinyCore\hardware\megaavr\2.6.11\cores\megatinycore/main.cpp:49
+ * called first in non-optiboot configurations (neither is needed on Optibooot configurations() *
+ * an extra bit of initialization code in .init3 to fix the vectors and still happen if user    *
+ * overrides main. In the past there was a USB-related function here, that is removed, as work  *
+ * will be needed in any event at the core level if VUSB-based "stuff" arrives, but really I'm  *
+ * just waiting for the DU-series now                                                           */
+int main() {
+ 82c:	cf 93       	push	r28
+ 82e:	df 93       	push	r29
+ 830:	cd b7       	in	r28, 0x3d	; 61
+ 832:	de b7       	in	r29, 0x3e	; 62
+ 834:	64 97       	sbiw	r28, 0x14	; 20
+ 836:	cd bf       	out	0x3d, r28	; 61
+ 838:	de bf       	out	0x3e, r29	; 62
+init_clock():
+C:\Users\User\AppData\Local\Arduino15\packages\megaTinyCore\hardware\megaavr\2.6.11\cores\megatinycore/wiring.c:460
+  #if (CLOCK_SOURCE == 0)
+    #if (defined(CLOCK_TUNE_INTERNAL))
+      tune_internal(); // Will be inlined as only called once. Just too long and ugly to put two implementations in middle of this.
+    #else
+      #if defined(_MCLK_CTRLB) && defined(F_CPU) && defined(_MAIN_CLOCK_PRESCALER)
+        _PROTECTED_WRITE(CLKCTRL_MCLKCTRLB,_MCLK_CTRLB);
+ 83a:	88 ed       	ldi	r24, 0xD8	; 216
+ 83c:	90 e0       	ldi	r25, 0x00	; 0
+ 83e:	84 bf       	out	0x34, r24	; 52
+ 840:	90 93 61 00 	sts	0x0061, r25	; 0x800061 <__RODATA_PM_OFFSET__+0x7f8061>
+init_ADC0():
+C:\Users\User\AppData\Local\Arduino15\packages\megaTinyCore\hardware\megaavr\2.6.11\cores\megatinycore/wiring.c:552
+
+
+/********************************* ADC ****************************************/
+void __attribute__((weak)) init_ADC0() {
+  ADC_t* pADC;
+  _fastPtr_d(pADC, &ADC0);
+ 844:	e0 e0       	ldi	r30, 0x00	; 0
+ 846:	f6 e0       	ldi	r31, 0x06	; 6
+C:\Users\User\AppData\Local\Arduino15\packages\megaTinyCore\hardware\megaavr\2.6.11\cores\megatinycore/wiring.c:573
+   **************************************************************************/
+    //                              30 MHz / 32 = 937 kHz,  32 MHz / 32 =  1 MHz.
+    #if   F_CPU   > 24000000     // 24 MHz / 16 = 1.5 MHz,  25 MHz / 32 =  780 kHz
+      pADC->CTRLC  = ADC_PRESC_DIV32_gc | ADC_REFSEL_VDDREF_gc | ADC_SAMPCAP_bm;
+    #elif F_CPU  >= 12000000    // 16 MHz / 16 = 1.0 MHz,  20 MHz / 16 = 1.25 MHz
+      pADC->CTRLC  = ADC_PRESC_DIV16_gc | ADC_REFSEL_VDDREF_gc | ADC_SAMPCAP_bm;
+ 848:	83 e5       	ldi	r24, 0x53	; 83
+ 84a:	82 83       	std	Z+2, r24	; 0x02
+C:\Users\User\AppData\Local\Arduino15\packages\megaTinyCore\hardware\megaavr\2.6.11\cores\megatinycore/wiring.c:584
+      pADC->CTRLC  =  ADC_PRESC_DIV2_gc | ADC_REFSEL_VDDREF_gc | ADC_SAMPCAP_bm;
+    #endif
+    #if   (F_CPU == 6000000 || F_CPU == 12000000 || F_CPU == 24000000 || F_CPU ==25000000)
+      pADC->SAMPCTRL = (7); // 9 ADC clocks, 12 us
+    #elif (F_CPU == 5000000 || F_CPU == 10000000 || F_CPU == 20000000)
+      pADC->SAMPCTRL = (13);   // 15 ADC clock,s 12 us
+ 84c:	8d e0       	ldi	r24, 0x0D	; 13
+ 84e:	85 83       	std	Z+5, r24	; 0x05
+C:\Users\User\AppData\Local\Arduino15\packages\megaTinyCore\hardware\megaavr\2.6.11\cores\megatinycore/wiring.c:588
+    #else
+      pADC->SAMPCTRL = (10); // 12 ADC clocks, 12 us
+    #endif
+    pADC->CTRLD    = ADC_INITDLY_DLY16_gc;
+ 850:	80 e2       	ldi	r24, 0x20	; 32
+ 852:	83 83       	std	Z+3, r24	; 0x03
+C:\Users\User\AppData\Local\Arduino15\packages\megaTinyCore\hardware\megaavr\2.6.11\cores\megatinycore/wiring.c:589
+    pADC->CTRLA    = ADC_ENABLE_bm;
+ 854:	81 e0       	ldi	r24, 0x01	; 1
+ 856:	80 83       	st	Z, r24
+init_TCA0():
+C:\Users\User\AppData\Local\Arduino15\packages\megaTinyCore\hardware\megaavr\2.6.11\cores\megatinycore/wiring.c:680
+
+void __attribute__((weak)) init_TCA0() {
+  /*  TYPE A TIMER   */
+  #if !defined(TCA_BUFFERED_3PIN)
+    #if defined(PORTMUX_CTRLC)
+      PORTMUX.CTRLC = TCA_PORTMUX;
+ 858:	80 93 02 02 	sts	0x0202, r24	; 0x800202 <__RODATA_PM_OFFSET__+0x7f8202>
+C:\Users\User\AppData\Local\Arduino15\packages\megaTinyCore\hardware\megaavr\2.6.11\cores\megatinycore/wiring.c:684
+    #else
+      PORTMUX.TCAROUTEA = TCA_PORTMUX;
+    #endif
+    TCA0.SPLIT.CTRLD   = TCA_SPLIT_SPLITM_bm;
+ 85c:	80 93 03 0a 	sts	0x0A03, r24	; 0x800a03 <__RODATA_PM_OFFSET__+0x7f8a03>
+C:\Users\User\AppData\Local\Arduino15\packages\megaTinyCore\hardware\megaavr\2.6.11\cores\megatinycore/wiring.c:685
+    TCA0.SPLIT.LPER    = PWM_TIMER_PERIOD;
+ 860:	9e ef       	ldi	r25, 0xFE	; 254
+ 862:	90 93 26 0a 	sts	0x0A26, r25	; 0x800a26 <__RODATA_PM_OFFSET__+0x7f8a26>
+C:\Users\User\AppData\Local\Arduino15\packages\megaTinyCore\hardware\megaavr\2.6.11\cores\megatinycore/wiring.c:686
+    TCA0.SPLIT.HPER    = PWM_TIMER_PERIOD;
+ 866:	90 93 27 0a 	sts	0x0A27, r25	; 0x800a27 <__RODATA_PM_OFFSET__+0x7f8a27>
+C:\Users\User\AppData\Local\Arduino15\packages\megaTinyCore\hardware\megaavr\2.6.11\cores\megatinycore/wiring.c:687
+    TCA0.SPLIT.CTRLA   = (_TIMERA_PRESCALER | TCA_SPLIT_ENABLE_bm);
+ 86a:	9b e0       	ldi	r25, 0x0B	; 11
+ 86c:	90 93 00 0a 	sts	0x0A00, r25	; 0x800a00 <__RODATA_PM_OFFSET__+0x7f8a00>
+init_millis():
+C:\Users\User\AppData\Local\Arduino15\packages\megaTinyCore\hardware\megaavr\2.6.11\cores\megatinycore/wiring.c:345
+      #else
+        TCA0.SINGLE.INTCTRL = TCA_SINGLE_OVF_bm;
+      #endif
+    #elif defined(MILLIS_USE_TIMERD0)
+      TCD_t* pTCD;
+      _fastPtr_d(pTCD, &TCD0);
+ 870:	e0 e8       	ldi	r30, 0x80	; 128
+ 872:	fa e0       	ldi	r31, 0x0A	; 10
+C:\Users\User\AppData\Local\Arduino15\packages\megaTinyCore\hardware\megaavr\2.6.11\cores\megatinycore/wiring.c:346
+      pTCD->CMPBCLR        = TIME_TRACKING_TIMER_PERIOD; // essentially, this is TOP
+ 874:	2d ef       	ldi	r18, 0xFD	; 253
+ 876:	31 e0       	ldi	r19, 0x01	; 1
+ 878:	26 a7       	std	Z+46, r18	; 0x2e
+ 87a:	37 a7       	std	Z+47, r19	; 0x2f
+C:\Users\User\AppData\Local\Arduino15\packages\megaTinyCore\hardware\megaavr\2.6.11\cores\megatinycore/wiring.c:347
+      pTCD->CTRLB          = 0x00; // oneramp mode
+ 87c:	11 82       	std	Z+1, r1	; 0x01
+C:\Users\User\AppData\Local\Arduino15\packages\megaTinyCore\hardware\megaavr\2.6.11\cores\megatinycore/wiring.c:348
+      pTCD->CTRLC          = 0x80;
+ 87e:	90 e8       	ldi	r25, 0x80	; 128
+ 880:	92 83       	std	Z+2, r25	; 0x02
+C:\Users\User\AppData\Local\Arduino15\packages\megaTinyCore\hardware\megaavr\2.6.11\cores\megatinycore/wiring.c:349
+      pTCD->INTCTRL        = 0x01; // enable interrupt
+ 882:	84 87       	std	Z+12, r24	; 0x0c
+C:\Users\User\AppData\Local\Arduino15\packages\megaTinyCore\hardware\megaavr\2.6.11\cores\megatinycore/wiring.c:350
+      pTCD->CTRLA          = _TIMERD0_PRESCALER | 0x01; // set clock source and enable!
+ 884:	91 e1       	ldi	r25, 0x11	; 17
+ 886:	90 83       	st	Z, r25
+main():
+C:\Users\User\AppData\Local\Arduino15\packages\megaTinyCore\hardware\megaavr\2.6.11\cores\megatinycore/main.cpp:53
+  onBeforeInit(); // Emnpty callback called before init but after the .init stuff. First normal code executed
+  init(); // Interrupts are turned on just prior to init() returning.
+  initVariant();
+  if (!onAfterInit()) sei();  // enable interrupts.
+ 888:	78 94       	sei
+takeOverTCA0():
+C:\Users\User\AppData\Local\Arduino15\packages\megaTinyCore\hardware\megaavr\2.6.11\cores\megatinycore/wiring_analog.c:1358
+  } // end of switch/case
+  pinMode(pin, OUTPUT);
+} // end of analogWrite
+
+void takeOverTCA0() {
+  TCA0.SPLIT.CTRLA = 0;                                 // Stop TCA0
+ 88a:	10 92 00 0a 	sts	0x0A00, r1	; 0x800a00 <__RODATA_PM_OFFSET__+0x7f8a00>
+C:\Users\User\AppData\Local\Arduino15\packages\megaTinyCore\hardware\megaavr\2.6.11\cores\megatinycore/wiring_analog.c:1359
+  __PeripheralControl &= ~TIMERA0;                        // Mark timer as user controlled
+ 88e:	90 91 00 3f 	lds	r25, 0x3F00	; 0x803f00 <__DATA_REGION_ORIGIN__>
+ 892:	9f 7e       	andi	r25, 0xEF	; 239
+ 894:	90 93 00 3f 	sts	0x3F00, r25	; 0x803f00 <__DATA_REGION_ORIGIN__>
+C:\Users\User\AppData\Local\Arduino15\packages\megaTinyCore\hardware\megaavr\2.6.11\cores\megatinycore/wiring_analog.c:1361
+  /* Okay, seriously? The datasheets and io headers disagree here */
+  TCA0.SPLIT.CTRLESET = TCA_SPLIT_CMD_RESET_gc | 0x03;  // Reset TCA0
+ 898:	9f e0       	ldi	r25, 0x0F	; 15
+ 89a:	90 93 05 0a 	sts	0x0A05, r25	; 0x800a05 <__RODATA_PM_OFFSET__+0x7f8a05>
+setupAudio():
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:216
+
+void setupAudio() {
+  takeOverTCA0();                                  // core lets go of TCA0
+  PORTMUX.CTRLC = 0;
+ 89e:	10 92 02 02 	sts	0x0202, r1	; 0x800202 <__RODATA_PM_OFFSET__+0x7f8202>
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:217
+  VPORTA.OUT &= ~PIN3_bm;
+ 8a2:	0b 98       	cbi	0x01, 3	; 1
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:218
+  VPORTA.DIR |= PIN3_bm;
+ 8a4:	03 9a       	sbi	0x00, 3	; 0
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:221
+
+  // PA3 is TCA0 output WO3, which exists only in split mode
+  TCA0.SPLIT.CTRLD = TCA_SPLIT_SPLITM_bm;
+ 8a6:	80 93 03 0a 	sts	0x0A03, r24	; 0x800a03 <__RODATA_PM_OFFSET__+0x7f8a03>
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:222
+  TCA0.SPLIT.HPER  = 255;
+ 8aa:	9f ef       	ldi	r25, 0xFF	; 255
+ 8ac:	90 93 27 0a 	sts	0x0A27, r25	; 0x800a27 <__RODATA_PM_OFFSET__+0x7f8a27>
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:223
+  TCA0.SPLIT.HCMP0 = 0;
+ 8b0:	10 92 29 0a 	sts	0x0A29, r1	; 0x800a29 <__RODATA_PM_OFFSET__+0x7f8a29>
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:224
+  TCA0.SPLIT.CTRLB = TCA_SPLIT_HCMP0EN_bm;
+ 8b4:	90 e1       	ldi	r25, 0x10	; 16
+ 8b6:	90 93 01 0a 	sts	0x0A01, r25	; 0x800a01 <__RODATA_PM_OFFSET__+0x7f8a01>
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:225
+  TCA0.SPLIT.CTRLA = TCA_SPLIT_CLKSEL_DIV1_gc | TCA_SPLIT_ENABLE_bm;
+ 8ba:	80 93 00 0a 	sts	0x0A00, r24	; 0x800a00 <__RODATA_PM_OFFSET__+0x7f8a00>
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:228
+
+  // Sample clock, rounded to the nearest CPU cycle
+  TCB0.CTRLA   = 0;
+ 8be:	10 92 40 0a 	sts	0x0A40, r1	; 0x800a40 <__RODATA_PM_OFFSET__+0x7f8a40>
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:229
+  TCB0.CTRLB   = TCB_CNTMODE_INT_gc;
+ 8c2:	10 92 41 0a 	sts	0x0A41, r1	; 0x800a41 <__RODATA_PM_OFFSET__+0x7f8a41>
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:230
+  TCB0.CNT     = 0;
+ 8c6:	10 92 4a 0a 	sts	0x0A4A, r1	; 0x800a4a <__RODATA_PM_OFFSET__+0x7f8a4a>
+ 8ca:	10 92 4b 0a 	sts	0x0A4B, r1	; 0x800a4b <__RODATA_PM_OFFSET__+0x7f8a4b>
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:231
+  TCB0.CCMP    = (F_CPU + SAMPLE_RATE / 2) / SAMPLE_RATE - 1;
+ 8ce:	2f e7       	ldi	r18, 0x7F	; 127
+ 8d0:	32 e0       	ldi	r19, 0x02	; 2
+ 8d2:	20 93 4c 0a 	sts	0x0A4C, r18	; 0x800a4c <__RODATA_PM_OFFSET__+0x7f8a4c>
+ 8d6:	30 93 4d 0a 	sts	0x0A4D, r19	; 0x800a4d <__RODATA_PM_OFFSET__+0x7f8a4d>
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:232
+  TCB0.INTCTRL = TCB_CAPT_bm;
+ 8da:	80 93 45 0a 	sts	0x0A45, r24	; 0x800a45 <__RODATA_PM_OFFSET__+0x7f8a45>
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:233
+  TCB0.CTRLA   = TCB_CLKSEL_CLKDIV1_gc | TCB_ENABLE_bm;
+ 8de:	80 93 40 0a 	sts	0x0A40, r24	; 0x800a40 <__RODATA_PM_OFFSET__+0x7f8a40>
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:234
+  sei();
+ 8e2:	78 94       	sei
+playSong():
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:273
+    voice[i].level = envelope[i] >> 8;
+  }
+}
+
+void playSong() {
+  const uint8_t *pos[2] = { track1, track2 };
+ 8e4:	20 91 44 8b 	lds	r18, 0x8B44	; 0x808b44 <__bss_end+0x4bf7>
+ 8e8:	30 91 45 8b 	lds	r19, 0x8B45	; 0x808b45 <__bss_end+0x4bf8>
+ 8ec:	40 91 46 8b 	lds	r20, 0x8B46	; 0x808b46 <__bss_end+0x4bf9>
+ 8f0:	50 91 47 8b 	lds	r21, 0x8B47	; 0x808b47 <__bss_end+0x4bfa>
+ 8f4:	29 8b       	std	Y+17, r18	; 0x11
+ 8f6:	3a 8b       	std	Y+18, r19	; 0x12
+ 8f8:	4b 8b       	std	Y+19, r20	; 0x13
+ 8fa:	5c 8b       	std	Y+20, r21	; 0x14
+noteOn():
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:239
+  sei();
+}
+
+void noteOn(uint8_t note, uint8_t units) {
+  uint8_t n = note + LOWEST_NOTE - 24;
+  __uint24 inc = pgm_read_dword(&octaveInc[n % 12]) >> (6 - n / 12);
+ 8fc:	0c e0       	ldi	r16, 0x0C	; 12
+playSong():
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:273
+    voice[i].level = envelope[i] >> 8;
+  }
+}
+
+void playSong() {
+  const uint8_t *pos[2] = { track1, track2 };
+ 8fe:	89 89       	ldd	r24, Y+17	; 0x11
+ 900:	9a 89       	ldd	r25, Y+18	; 0x12
+ 902:	ab 89       	ldd	r26, Y+19	; 0x13
+ 904:	bc 89       	ldd	r27, Y+20	; 0x14
+ 906:	89 83       	std	Y+1, r24	; 0x01
+ 908:	9a 83       	std	Y+2, r25	; 0x02
+ 90a:	ab 83       	std	Y+3, r26	; 0x03
+ 90c:	bc 83       	std	Y+4, r27	; 0x04
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:274
+  uint8_t wait[2] = { 24, 0 };                     // units until the next event
+ 90e:	88 e1       	ldi	r24, 0x18	; 24
+ 910:	8f 83       	std	Y+7, r24	; 0x07
+ 912:	18 86       	std	Y+8, r1	; 0x08
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:275
+  uint8_t timing[2] = { 0, 0 };
+ 914:	1d 82       	std	Y+5, r1	; 0x05
+ 916:	1e 82       	std	Y+6, r1	; 0x06
+main():
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:277
+  uint16_t now = 0;                                // units since the start
+  uint8_t nextTempo = 0;
+ 918:	10 e0       	ldi	r17, 0x00	; 0
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:276
+
+void playSong() {
+  const uint8_t *pos[2] = { track1, track2 };
+  uint8_t wait[2] = { 24, 0 };                     // units until the next event
+  uint8_t timing[2] = { 0, 0 };
+  uint16_t now = 0;                                // units since the start
+ 91a:	1b 86       	std	Y+11, r1	; 0x0b
+ 91c:	1c 86       	std	Y+12, r1	; 0x0c
+playSong():
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:281
+  uint8_t nextTempo = 0;
+  uint8_t playing;
+
+  do {
+    if (nextTempo < TEMPOS && now == pgm_read_word(&tempos[nextTempo].unit)) {
+ 91e:	18 30       	cpi	r17, 0x08	; 8
+ 920:	d8 f4       	brcc	.+54     	; 0x958 <main+0x12c>
+ 922:	a4 e0       	ldi	r26, 0x04	; 4
+ 924:	1a 9f       	mul	r17, r26
+ 926:	c0 01       	movw	r24, r0
+ 928:	11 24       	eor	r1, r1
+ 92a:	fc 01       	movw	r30, r24
+ 92c:	e9 5c       	subi	r30, 0xC9	; 201
+ 92e:	f9 4f       	sbci	r31, 0xF9	; 249
+ 930:	25 91       	lpm	r18, Z+
+ 932:	34 91       	lpm	r19, Z
+ 934:	eb 85       	ldd	r30, Y+11	; 0x0b
+ 936:	fc 85       	ldd	r31, Y+12	; 0x0c
+ 938:	2e 17       	cp	r18, r30
+ 93a:	3f 07       	cpc	r19, r31
+ 93c:	69 f4       	brne	.+26     	; 0x958 <main+0x12c>
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:282
+      uint16_t samples = pgm_read_word(&tempos[nextTempo].samples);
+ 93e:	fc 01       	movw	r30, r24
+ 940:	e7 5c       	subi	r30, 0xC7	; 199
+ 942:	f9 4f       	sbci	r31, 0xF9	; 249
+ 944:	25 91       	lpm	r18, Z+
+ 946:	34 91       	lpm	r19, Z
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:283
+      ATOMIC_BLOCK(ATOMIC_RESTORESTATE) { unitSamples = samples; }
+ 948:	8f b7       	in	r24, 0x3f	; 63
+__iCliRetVal():
+c:\users\user\appdata\local\arduino15\packages\dxcore\tools\avr-gcc\7.3.0-atmel3.6.1-azduino7b1\avr\include\util/atomic.h:50
+    return 1;
+}
+
+static __inline__ uint8_t __iCliRetVal(void)
+{
+    cli();
+ 94a:	f8 94       	cli
+playSong():
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:283
+ 94c:	20 93 01 3f 	sts	0x3F01, r18	; 0x803f01 <unitSamples>
+ 950:	30 93 02 3f 	sts	0x3F02, r19	; 0x803f02 <unitSamples+0x1>
+__iRestore():
+c:\users\user\appdata\local\arduino15\packages\dxcore\tools\avr-gcc\7.3.0-atmel3.6.1-azduino7b1\avr\include\util/atomic.h:70
+    (void)__s;
+}
+
+static __inline__ void __iRestore(const  uint8_t *__s)
+{
+    SREG = *__s;
+ 954:	8f bf       	out	0x3f, r24	; 63
+playSong():
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:284
+      nextTempo++;
+ 956:	1f 5f       	subi	r17, 0xFF	; 255
+ 958:	de 01       	movw	r26, r28
+ 95a:	11 96       	adiw	r26, 0x01	; 1
+ 95c:	5e 01       	movw	r10, r28
+ 95e:	f7 e0       	ldi	r31, 0x07	; 7
+ 960:	af 0e       	add	r10, r31
+ 962:	b1 1c       	adc	r11, r1
+ 964:	9e 01       	movw	r18, r28
+ 966:	2b 5f       	subi	r18, 0xFB	; 251
+ 968:	3f 4f       	sbci	r19, 0xFF	; 255
+ 96a:	29 87       	std	Y+9, r18	; 0x09
+ 96c:	3a 87       	std	Y+10, r19	; 0x0a
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:288
+    }
+    now++;
+    playing = 0;
+    for (uint8_t t = 0; t < 2; t++) {
+ 96e:	1f 86       	std	Y+15, r1	; 0x0f
+ 970:	18 8a       	std	Y+16, r1	; 0x10
+main():
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:287
+      uint16_t samples = pgm_read_word(&tempos[nextTempo].samples);
+      ATOMIC_BLOCK(ATOMIC_RESTORESTATE) { unitSamples = samples; }
+      nextTempo++;
+    }
+    now++;
+    playing = 0;
+ 972:	f1 2c       	mov	r15, r1
+playSong():
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:289
+    for (uint8_t t = 0; t < 2; t++) {
+      while (wait[t] == 0) {
+ 974:	f5 01       	movw	r30, r10
+ 976:	80 81       	ld	r24, Z
+ 978:	81 11       	cpse	r24, r1
+ 97a:	ab c0       	rjmp	.+342    	; 0xad2 <main+0x2a6>
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:290
+        uint8_t b = pgm_read_byte(pos[t]);
+ 97c:	8d 91       	ld	r24, X+
+ 97e:	9c 91       	ld	r25, X
+ 980:	11 97       	sbiw	r26, 0x01	; 1
+ 982:	fc 01       	movw	r30, r24
+ 984:	44 91       	lpm	r20, Z
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:291
+        if (b == 0xFF) break;                      // end of this track
+ 986:	4f 3f       	cpi	r20, 0xFF	; 255
+ 988:	09 f4       	brne	.+2      	; 0x98c <main+0x160>
+ 98a:	af c0       	rjmp	.+350    	; 0xaea <main+0x2be>
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:292
+        pos[t]++;
+ 98c:	31 96       	adiw	r30, 0x01	; 1
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:293
+        if (b & 0x80) timing[t] = pgm_read_byte(pos[t]++);
+ 98e:	47 fd       	sbrc	r20, 7
+ 990:	3a c0       	rjmp	.+116    	; 0xa06 <main+0x1da>
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:292
+    playing = 0;
+    for (uint8_t t = 0; t < 2; t++) {
+      while (wait[t] == 0) {
+        uint8_t b = pgm_read_byte(pos[t]);
+        if (b == 0xFF) break;                      // end of this track
+        pos[t]++;
+ 992:	ed 93       	st	X+, r30
+ 994:	fc 93       	st	X, r31
+ 996:	11 97       	sbiw	r26, 0x01	; 1
+ 998:	e9 85       	ldd	r30, Y+9	; 0x09
+ 99a:	fa 85       	ldd	r31, Y+10	; 0x0a
+ 99c:	80 81       	ld	r24, Z
+ 99e:	90 e0       	ldi	r25, 0x00	; 0
+ 9a0:	88 0f       	add	r24, r24
+ 9a2:	99 1f       	adc	r25, r25
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:295
+        if (b & 0x80) timing[t] = pgm_read_byte(pos[t]++);
+        const Timing *p = &timings[timing[t]];
+        if (!(b & 0x40)) wait[t] = pgm_read_byte(&p->wait);
+ 9a4:	46 fd       	sbrc	r20, 6
+ 9a6:	06 c0       	rjmp	.+12     	; 0x9b4 <main+0x188>
+ 9a8:	fc 01       	movw	r30, r24
+ 9aa:	e2 52       	subi	r30, 0x22	; 34
+ 9ac:	fa 4f       	sbci	r31, 0xFA	; 250
+ 9ae:	24 91       	lpm	r18, Z
+ 9b0:	f5 01       	movw	r30, r10
+ 9b2:	20 83       	st	Z, r18
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:296
+        noteOn(b & 0x3F, pgm_read_byte(&p->length));
+ 9b4:	fc 01       	movw	r30, r24
+ 9b6:	e3 52       	subi	r30, 0x23	; 35
+ 9b8:	fa 4f       	sbci	r31, 0xFA	; 250
+ 9ba:	e4 90       	lpm	r14, Z
+ 9bc:	4f 73       	andi	r20, 0x3F	; 63
+noteOn():
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:238
+  TCB0.CTRLA   = TCB_CLKSEL_CLKDIV1_gc | TCB_ENABLE_bm;
+  sei();
+}
+
+void noteOn(uint8_t note, uint8_t units) {
+  uint8_t n = note + LOWEST_NOTE - 24;
+ 9be:	44 5f       	subi	r20, 0xF4	; 244
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:239
+  __uint24 inc = pgm_read_dword(&octaveInc[n % 12]) >> (6 - n / 12);
+ 9c0:	84 2f       	mov	r24, r20
+ 9c2:	60 2f       	mov	r22, r16
+ 9c4:	b1 d0       	rcall	.+354    	; 0xb28 <__udivmodqi4>
+ 9c6:	24 e0       	ldi	r18, 0x04	; 4
+ 9c8:	92 9f       	mul	r25, r18
+ 9ca:	f0 01       	movw	r30, r0
+ 9cc:	11 24       	eor	r1, r1
+ 9ce:	e3 55       	subi	r30, 0x53	; 83
+ 9d0:	fa 4f       	sbci	r31, 0xFA	; 250
+ 9d2:	45 90       	lpm	r4, Z+
+ 9d4:	55 90       	lpm	r5, Z+
+ 9d6:	65 90       	lpm	r6, Z+
+ 9d8:	74 90       	lpm	r7, Z
+ 9da:	ed e3       	ldi	r30, 0x3D	; 61
+ 9dc:	ff e3       	ldi	r31, 0x3F	; 63
+ 9de:	ed 87       	std	Y+13, r30	; 0x0d
+ 9e0:	fe 87       	std	Y+14, r31	; 0x0e
+ 9e2:	30 e0       	ldi	r19, 0x00	; 0
+ 9e4:	20 e0       	ldi	r18, 0x00	; 0
+ 9e6:	92 2e       	mov	r9, r18
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:242
+
+  for (uint8_t i = 0; i < VOICES; i++) {
+    if (unitsLeft[i]) continue;
+ 9e8:	81 91       	ld	r24, Z+
+ 9ea:	88 23       	and	r24, r24
+ 9ec:	a9 f0       	breq	.+42     	; 0xa18 <main+0x1ec>
+ 9ee:	2f 5f       	subi	r18, 0xFF	; 255
+ 9f0:	3f 4f       	sbci	r19, 0xFF	; 255
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:241
+
+void noteOn(uint8_t note, uint8_t units) {
+  uint8_t n = note + LOWEST_NOTE - 24;
+  __uint24 inc = pgm_read_dword(&octaveInc[n % 12]) >> (6 - n / 12);
+
+  for (uint8_t i = 0; i < VOICES; i++) {
+ 9f2:	26 30       	cpi	r18, 0x06	; 6
+ 9f4:	31 05       	cpc	r19, r1
+ 9f6:	09 f4       	brne	.+2      	; 0x9fa <main+0x1ce>
+ 9f8:	bd cf       	rjmp	.-134    	; 0x974 <main+0x148>
+ 9fa:	f5 cf       	rjmp	.-22     	; 0x9e6 <main+0x1ba>
+playSong():
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:288
+      ATOMIC_BLOCK(ATOMIC_RESTORESTATE) { unitSamples = samples; }
+      nextTempo++;
+    }
+    now++;
+    playing = 0;
+    for (uint8_t t = 0; t < 2; t++) {
+ 9fc:	41 e0       	ldi	r20, 0x01	; 1
+ 9fe:	50 e0       	ldi	r21, 0x00	; 0
+ a00:	4f 87       	std	Y+15, r20	; 0x0f
+ a02:	58 8b       	std	Y+16, r21	; 0x10
+ a04:	b7 cf       	rjmp	.-146    	; 0x974 <main+0x148>
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:293
+      while (wait[t] == 0) {
+        uint8_t b = pgm_read_byte(pos[t]);
+        if (b == 0xFF) break;                      // end of this track
+        pos[t]++;
+        if (b & 0x80) timing[t] = pgm_read_byte(pos[t]++);
+ a06:	02 96       	adiw	r24, 0x02	; 2
+ a08:	8d 93       	st	X+, r24
+ a0a:	9c 93       	st	X, r25
+ a0c:	11 97       	sbiw	r26, 0x01	; 1
+ a0e:	84 91       	lpm	r24, Z
+ a10:	e9 85       	ldd	r30, Y+9	; 0x09
+ a12:	fa 85       	ldd	r31, Y+10	; 0x0a
+ a14:	80 83       	st	Z, r24
+ a16:	c0 cf       	rjmp	.-128    	; 0x998 <main+0x16c>
+noteOn():
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:239
+  sei();
+}
+
+void noteOn(uint8_t note, uint8_t units) {
+  uint8_t n = note + LOWEST_NOTE - 24;
+  __uint24 inc = pgm_read_dword(&octaveInc[n % 12]) >> (6 - n / 12);
+ a18:	84 2f       	mov	r24, r20
+ a1a:	60 2f       	mov	r22, r16
+ a1c:	85 d0       	rcall	.+266    	; 0xb28 <__udivmodqi4>
+ a1e:	46 e0       	ldi	r20, 0x06	; 6
+ a20:	50 e0       	ldi	r21, 0x00	; 0
+ a22:	48 1b       	sub	r20, r24
+ a24:	51 09       	sbc	r21, r1
+ a26:	ca 01       	movw	r24, r20
+ a28:	b3 01       	movw	r22, r6
+ a2a:	a2 01       	movw	r20, r4
+ a2c:	04 c0       	rjmp	.+8      	; 0xa36 <main+0x20a>
+ a2e:	76 95       	lsr	r23
+ a30:	67 95       	ror	r22
+ a32:	57 95       	ror	r21
+ a34:	47 95       	ror	r20
+ a36:	8a 95       	dec	r24
+ a38:	d2 f7       	brpl	.-12     	; 0xa2e <main+0x202>
+ a3a:	3a 01       	movw	r6, r20
+ a3c:	86 2e       	mov	r8, r22
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:243
+
+  for (uint8_t i = 0; i < VOICES; i++) {
+    if (unitsLeft[i]) continue;
+    unitsLeft[i] = units;
+ a3e:	f9 01       	movw	r30, r18
+ a40:	e3 5c       	subi	r30, 0xC3	; 195
+ a42:	f0 4c       	sbci	r31, 0xC0	; 192
+ a44:	e0 82       	st	Z, r14
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:244
+    envelope[i]  = (uint16_t)VOLUME << 8;
+ a46:	f9 01       	movw	r30, r18
+ a48:	ee 0f       	add	r30, r30
+ a4a:	ff 1f       	adc	r31, r31
+ a4c:	ef 5c       	subi	r30, 0xCF	; 207
+ a4e:	f0 4c       	sbci	r31, 0xC0	; 192
+ a50:	80 e0       	ldi	r24, 0x00	; 0
+ a52:	9a e2       	ldi	r25, 0x2A	; 42
+ a54:	80 83       	st	Z, r24
+ a56:	91 83       	std	Z+1, r25	; 0x01
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:245
+    ATOMIC_BLOCK(ATOMIC_RESTORESTATE) {
+ a58:	5f b6       	in	r5, 0x3f	; 63
+__iCliRetVal():
+c:\users\user\appdata\local\arduino15\packages\dxcore\tools\avr-gcc\7.3.0-atmel3.6.1-azduino7b1\avr\include\util/atomic.h:50
+    return 1;
+}
+
+static __inline__ uint8_t __iCliRetVal(void)
+{
+    cli();
+ a5a:	f8 94       	cli
+ a5c:	90 e0       	ldi	r25, 0x00	; 0
+ a5e:	80 e0       	ldi	r24, 0x00	; 0
+main():
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:247
+      // Start in phase with a voice already on this pitch, or they could cancel out
+      __uint24 phase = 0;
+ a60:	c1 2c       	mov	r12, r1
+ a62:	d1 2c       	mov	r13, r1
+ a64:	e1 2c       	mov	r14, r1
+noteOn():
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:249
+      for (uint8_t j = 0; j < VOICES; j++) {
+        if (j != i && unitsLeft[j] && voice[j].inc == inc) phase = voice[j].phase;
+ a66:	98 16       	cp	r9, r24
+ a68:	c1 f0       	breq	.+48     	; 0xa9a <main+0x26e>
+ a6a:	ed 85       	ldd	r30, Y+13	; 0x0d
+ a6c:	fe 85       	ldd	r31, Y+14	; 0x0e
+ a6e:	40 80       	ld	r4, Z
+ a70:	44 20       	and	r4, r4
+ a72:	99 f0       	breq	.+38     	; 0xa9a <main+0x26e>
+ a74:	77 e0       	ldi	r23, 0x07	; 7
+ a76:	47 2e       	mov	r4, r23
+ a78:	48 9e       	mul	r4, r24
+ a7a:	f0 01       	movw	r30, r0
+ a7c:	49 9e       	mul	r4, r25
+ a7e:	f0 0d       	add	r31, r0
+ a80:	11 24       	eor	r1, r1
+ a82:	e9 5f       	subi	r30, 0xF9	; 249
+ a84:	f0 4c       	sbci	r31, 0xC0	; 192
+ a86:	23 80       	ldd	r2, Z+3	; 0x03
+ a88:	34 80       	ldd	r3, Z+4	; 0x04
+ a8a:	45 80       	ldd	r4, Z+5	; 0x05
+ a8c:	62 14       	cp	r6, r2
+ a8e:	73 04       	cpc	r7, r3
+ a90:	84 04       	cpc	r8, r4
+ a92:	19 f4       	brne	.+6      	; 0xa9a <main+0x26e>
+ a94:	c0 80       	ld	r12, Z
+ a96:	d1 80       	ldd	r13, Z+1	; 0x01
+ a98:	e2 80       	ldd	r14, Z+2	; 0x02
+ a9a:	01 96       	adiw	r24, 0x01	; 1
+ a9c:	ed 85       	ldd	r30, Y+13	; 0x0d
+ a9e:	fe 85       	ldd	r31, Y+14	; 0x0e
+ aa0:	31 96       	adiw	r30, 0x01	; 1
+ aa2:	ed 87       	std	Y+13, r30	; 0x0d
+ aa4:	fe 87       	std	Y+14, r31	; 0x0e
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:248
+    unitsLeft[i] = units;
+    envelope[i]  = (uint16_t)VOLUME << 8;
+    ATOMIC_BLOCK(ATOMIC_RESTORESTATE) {
+      // Start in phase with a voice already on this pitch, or they could cancel out
+      __uint24 phase = 0;
+      for (uint8_t j = 0; j < VOICES; j++) {
+ aa6:	86 30       	cpi	r24, 0x06	; 6
+ aa8:	91 05       	cpc	r25, r1
+ aaa:	e9 f6       	brne	.-70     	; 0xa66 <main+0x23a>
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:251
+        if (j != i && unitsLeft[j] && voice[j].inc == inc) phase = voice[j].phase;
+      }
+      voice[i].phase = phase;
+ aac:	87 e0       	ldi	r24, 0x07	; 7
+ aae:	48 2e       	mov	r4, r24
+ ab0:	42 9e       	mul	r4, r18
+ ab2:	f0 01       	movw	r30, r0
+ ab4:	43 9e       	mul	r4, r19
+ ab6:	f0 0d       	add	r31, r0
+ ab8:	11 24       	eor	r1, r1
+ aba:	e9 5f       	subi	r30, 0xF9	; 249
+ abc:	f0 4c       	sbci	r31, 0xC0	; 192
+ abe:	c0 82       	st	Z, r12
+ ac0:	d1 82       	std	Z+1, r13	; 0x01
+ ac2:	e2 82       	std	Z+2, r14	; 0x02
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:252
+      voice[i].inc   = inc;
+ ac4:	43 83       	std	Z+3, r20	; 0x03
+ ac6:	54 83       	std	Z+4, r21	; 0x04
+ ac8:	65 83       	std	Z+5, r22	; 0x05
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:253
+      voice[i].level = VOLUME;
+ aca:	2a e2       	ldi	r18, 0x2A	; 42
+ acc:	26 83       	std	Z+6, r18	; 0x06
+__iRestore():
+c:\users\user\appdata\local\arduino15\packages\dxcore\tools\avr-gcc\7.3.0-atmel3.6.1-azduino7b1\avr\include\util/atomic.h:70
+    (void)__s;
+}
+
+static __inline__ void __iRestore(const  uint8_t *__s)
+{
+    SREG = *__s;
+ ace:	5f be       	out	0x3f, r5	; 63
+c:\users\user\appdata\local\arduino15\packages\dxcore\tools\avr-gcc\7.3.0-atmel3.6.1-azduino7b1\avr\include\util/atomic.h:71
+    __asm__ volatile ("" ::: "memory");
+ ad0:	51 cf       	rjmp	.-350    	; 0x974 <main+0x148>
+playSong():
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:299
+        const Timing *p = &timings[timing[t]];
+        if (!(b & 0x40)) wait[t] = pgm_read_byte(&p->wait);
+        noteOn(b & 0x3F, pgm_read_byte(&p->length));
+      }
+      if (wait[t]) {
+        wait[t]--;
+ ad2:	e7 e0       	ldi	r30, 0x07	; 7
+ ad4:	f0 e0       	ldi	r31, 0x00	; 0
+ ad6:	ec 0f       	add	r30, r28
+ ad8:	fd 1f       	adc	r31, r29
+ ada:	2f 85       	ldd	r18, Y+15	; 0x0f
+ adc:	38 89       	ldd	r19, Y+16	; 0x10
+ ade:	e2 0f       	add	r30, r18
+ ae0:	f3 1f       	adc	r31, r19
+ ae2:	81 50       	subi	r24, 0x01	; 1
+ ae4:	80 83       	st	Z, r24
+main():
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:300
+        playing = 1;
+ ae6:	ff 24       	eor	r15, r15
+ ae8:	f3 94       	inc	r15
+ aea:	12 96       	adiw	r26, 0x02	; 2
+ aec:	3f ef       	ldi	r19, 0xFF	; 255
+ aee:	a3 1a       	sub	r10, r19
+ af0:	b3 0a       	sbc	r11, r19
+ af2:	49 85       	ldd	r20, Y+9	; 0x09
+ af4:	5a 85       	ldd	r21, Y+10	; 0x0a
+ af6:	4f 5f       	subi	r20, 0xFF	; 255
+ af8:	5f 4f       	sbci	r21, 0xFF	; 255
+ afa:	49 87       	std	Y+9, r20	; 0x09
+ afc:	5a 87       	std	Y+10, r21	; 0x0a
+playSong():
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:288
+      ATOMIC_BLOCK(ATOMIC_RESTORESTATE) { unitSamples = samples; }
+      nextTempo++;
+    }
+    now++;
+    playing = 0;
+    for (uint8_t t = 0; t < 2; t++) {
+ afe:	2f 85       	ldd	r18, Y+15	; 0x0f
+ b00:	38 89       	ldd	r19, Y+16	; 0x10
+ b02:	21 30       	cpi	r18, 0x01	; 1
+ b04:	31 05       	cpc	r19, r1
+ b06:	09 f0       	breq	.+2      	; 0xb0a <main+0x2de>
+ b08:	79 cf       	rjmp	.-270    	; 0x9fc <main+0x1d0>
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:303
+      if (wait[t]) {
+        wait[t]--;
+        playing = 1;
+      }
+    }
+    if (playing) nextUnit();
+ b0a:	ff 20       	and	r15, r15
+ b0c:	41 f0       	breq	.+16     	; 0xb1e <main+0x2f2>
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:286
+    if (nextTempo < TEMPOS && now == pgm_read_word(&tempos[nextTempo].unit)) {
+      uint16_t samples = pgm_read_word(&tempos[nextTempo].samples);
+      ATOMIC_BLOCK(ATOMIC_RESTORESTATE) { unitSamples = samples; }
+      nextTempo++;
+    }
+    now++;
+ b0e:	4b 85       	ldd	r20, Y+11	; 0x0b
+ b10:	5c 85       	ldd	r21, Y+12	; 0x0c
+ b12:	4f 5f       	subi	r20, 0xFF	; 255
+ b14:	5f 4f       	sbci	r21, 0xFF	; 255
+ b16:	4b 87       	std	Y+11, r20	; 0x0b
+ b18:	5c 87       	std	Y+12, r21	; 0x0c
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:303
+      if (wait[t]) {
+        wait[t]--;
+        playing = 1;
+      }
+    }
+    if (playing) nextUnit();
+ b1a:	c6 dd       	rcall	.-1140   	; 0x6a8 <nextUnit()>
+ b1c:	00 cf       	rjmp	.-512    	; 0x91e <main+0xf2>
+ b1e:	18 e6       	ldi	r17, 0x68	; 104
+loop():
+C:\Users\User\Desktop\music_attiny412\wo_zou_hou/wo_zou_hou.ino:314
+}
+
+void loop() {
+  playSong();
+#if REPEAT_SONG
+  for (uint8_t i = 0; i < 104; i++) nextUnit();    // 2 s pause
+ b20:	c3 dd       	rcall	.-1146   	; 0x6a8 <nextUnit()>
+ b22:	11 50       	subi	r17, 0x01	; 1
+ b24:	e9 f7       	brne	.-6      	; 0xb20 <main+0x2f4>
+ b26:	eb ce       	rjmp	.-554    	; 0x8fe <main+0xd2>
+
+00000b28 <__udivmodqi4>:
+__udivmodqi4():
+/home/admin/Arduino/toolchain-avr-special-master/gcc-build/avr/avrxmega3/short-calls/libgcc/../../../../../gcc/libgcc/config/avr/lib1funcs.S:1346
+ b28:	99 1b       	sub	r25, r25
+/home/admin/Arduino/toolchain-avr-special-master/gcc-build/avr/avrxmega3/short-calls/libgcc/../../../../../gcc/libgcc/config/avr/lib1funcs.S:1347
+ b2a:	79 e0       	ldi	r23, 0x09	; 9
+/home/admin/Arduino/toolchain-avr-special-master/gcc-build/avr/avrxmega3/short-calls/libgcc/../../../../../gcc/libgcc/config/avr/lib1funcs.S:1348
+ b2c:	04 c0       	rjmp	.+8      	; 0xb36 <__udivmodqi4_ep>
+
+00000b2e <__udivmodqi4_loop>:
+/home/admin/Arduino/toolchain-avr-special-master/gcc-build/avr/avrxmega3/short-calls/libgcc/../../../../../gcc/libgcc/config/avr/lib1funcs.S:1350
+ b2e:	99 1f       	adc	r25, r25
+/home/admin/Arduino/toolchain-avr-special-master/gcc-build/avr/avrxmega3/short-calls/libgcc/../../../../../gcc/libgcc/config/avr/lib1funcs.S:1351
+ b30:	96 17       	cp	r25, r22
+/home/admin/Arduino/toolchain-avr-special-master/gcc-build/avr/avrxmega3/short-calls/libgcc/../../../../../gcc/libgcc/config/avr/lib1funcs.S:1352
+ b32:	08 f0       	brcs	.+2      	; 0xb36 <__udivmodqi4_ep>
+/home/admin/Arduino/toolchain-avr-special-master/gcc-build/avr/avrxmega3/short-calls/libgcc/../../../../../gcc/libgcc/config/avr/lib1funcs.S:1353
+ b34:	96 1b       	sub	r25, r22
+
+00000b36 <__udivmodqi4_ep>:
+/home/admin/Arduino/toolchain-avr-special-master/gcc-build/avr/avrxmega3/short-calls/libgcc/../../../../../gcc/libgcc/config/avr/lib1funcs.S:1355
+ b36:	88 1f       	adc	r24, r24
+/home/admin/Arduino/toolchain-avr-special-master/gcc-build/avr/avrxmega3/short-calls/libgcc/../../../../../gcc/libgcc/config/avr/lib1funcs.S:1356
+ b38:	7a 95       	dec	r23
+/home/admin/Arduino/toolchain-avr-special-master/gcc-build/avr/avrxmega3/short-calls/libgcc/../../../../../gcc/libgcc/config/avr/lib1funcs.S:1357
+ b3a:	c9 f7       	brne	.-14     	; 0xb2e <__udivmodqi4_loop>
+/home/admin/Arduino/toolchain-avr-special-master/gcc-build/avr/avrxmega3/short-calls/libgcc/../../../../../gcc/libgcc/config/avr/lib1funcs.S:1358
+ b3c:	80 95       	com	r24
+/home/admin/Arduino/toolchain-avr-special-master/gcc-build/avr/avrxmega3/short-calls/libgcc/../../../../../gcc/libgcc/config/avr/lib1funcs.S:1360
+ b3e:	08 95       	ret
+
+00000b40 <_exit>:
+exit():
+/home/admin/Arduino/toolchain-avr-special-master/gcc-build/avr/avrxmega3/short-calls/libgcc/../../../../../gcc/libgcc/config/avr/lib1funcs.S:2278
+ b40:	f8 94       	cli
+
+00000b42 <__stop_program>:
+__stop_program():
+/home/admin/Arduino/toolchain-avr-special-master/gcc-build/avr/avrxmega3/short-calls/libgcc/../../../../../gcc/libgcc/config/avr/lib1funcs.S:2280
+ b42:	ff cf       	rjmp	.-2      	; 0xb42 <__stop_program>
